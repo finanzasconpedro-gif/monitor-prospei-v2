@@ -812,7 +812,10 @@ IND_OVERRIDE = {"ANET": "Communication Equipment"}
 # Grupos de pares a medida. Alphabet y Meta caen en "Comunicaciones", que mezcla telefónicas y cable (Verizon,
 # AT&T, Comcast: P/E de 6-8x y casi sin crecimiento). Su industria tiene pocas empresas, así que la mediana
 # salía del sector y las mostraba "caras" sin serlo. Se comparan contra las grandes tecnológicas.
-PEER_SET = {"GOOGL": "megatech", "GOOG": "megatech", "META": "megatech"}
+PEER_SET = {"GOOGL": "megatech", "GOOG": "megatech", "META": "megatech",
+            # Amazon y Apple: su industria tiene pocas empresas y caían en la mediana de todo el sector
+            # (consumo discrecional 18,9x, con constructoras y automotrices; tecnología 18,6x)
+            "AMZN": "megatech", "AAPL": "megatech"}
 PEER_GRP = {"megatech": ({"GOOGL", "GOOG", "META", "AMZN", "MSFT", "AAPL", "NVDA", "NFLX"}, "las grandes tecnológicas")}
 
 
@@ -1296,7 +1299,8 @@ def vm_status(pts):
     elif z == "Mantener":
         st = "Alcanzó su valor justo" if zp == "Compra" else "Sin margen, tendencia alcista"
     else:
-        st = "Perdió impulso: pasó de Mantener a Evitar" if zp == "Mantener" else "Cara y perdiendo fuerza"
+        st = ("En su valor justo, perdiendo fuerza" if x <= FAIR_TOL else
+              "Perdió impulso: pasó de Mantener a Evitar" if zp == "Mantener" else "Cara y perdiendo fuerza")
     return z, zp, st
 
 
@@ -1403,6 +1407,7 @@ def load_prev_verdicts(path="data.json"):
 
 
 def add_verdicts(df, prev, mkt_up=True):
+    df["vprev"] = [prev.get(t) for t in df.t]
     vv = [verdict(r, mkt_up) for r in df.itertuples()]
     df["verdict"] = [v[0] for v in vv]
     df["verdict_why"] = [v[1] for v in vv]
@@ -1418,6 +1423,14 @@ V_AT, V_AF = 65, 60      # umbrales: técnico y fundamental
 # anual ~18%) es un margen amplio, pero en una tecnológica o un ADR argentino (40-60%) es ruido de pocas
 # semanas. Se exige la mitad de su volatilidad anual, con un piso de 10% y un techo de 30%.
 UP_MIN, UP_MAX, UP_VOL = 0.10, 0.30, 0.5
+# Zona de valor justo: una acción que ya estaba en compra no la pierde por quedar apenas arriba de su valor justo
+# (AMZN pasó de "Comprar en partes" a "Evitar" y volvió, del 24 al 27/11/2026, moviéndose ±2% alrededor de él).
+# Para entrar se sigue exigiendo estar en el valor justo o debajo; para salir, alejarse más de 5% por encima.
+FAIR_TOL = 0.05
+
+
+def fair_tol(r):
+    return FAIR_TOL if getattr(r, "vprev", None) in ("Comprar", "Comprar en partes") else 0.0
 
 
 def up_req(r):
@@ -1637,7 +1650,7 @@ def verdict(r, mkt_up=True):
     else:   # valuación con peso bajo: solo que no esté por encima de su valor justo
         val_checks = [
             (all(L[k] != 0 for k in ("cal", "tec")), "ninguna luz roja en calidad o técnico"),
-            (up is None or up >= 0 or doubt, f"no cotizar por encima de su valor justo (tiene {up*100:+.0f}%)" if up is not None else "valor justo"),
+            (up is None or up >= -fair_tol(r) or doubt, f"no cotizar por encima de su valor justo (tiene {up*100:+.0f}%)" if up is not None else "valor justo"),
         ]
     checks = [
         (r.at >= V_AT, f"técnico ≥ {V_AT} (tiene {r.at:.0f})"),
@@ -1715,8 +1728,11 @@ def verdict(r, mkt_up=True):
         if r.af < 40:
             det.append(f"fundamentos débiles ({r.af:.0f} de 100)")
         return "Evitar", "Evitar: empresa en problemas: " + ", ".join(det) + ". Las señales del motor no se probaron con empresas así."
-    if r.vm_z == "Evitar" or r.cyc or (r.val_verdict == "Cara" and r.trend_n <= 0):
-        why = "pico de ciclo" if r.cyc else "cara y perdiendo fuerza" if r.vm_z == "Evitar" else "cara y sin tendencia alcista"
+    # "Cara y perdiendo fuerza" solo si de verdad está por encima de su valor justo: arriba del margen de la zona de
+    # valor justo (0% si no estaba en compra, 5% si ya lo estaba).
+    vm_evitar = r.vm_z == "Evitar" and (up is None or up < -fair_tol(r))
+    if vm_evitar or r.cyc or (r.val_verdict == "Cara" and r.trend_n <= 0):
+        why = "pico de ciclo" if r.cyc else "cara y perdiendo fuerza" if vm_evitar else "cara y sin tendencia alcista"
         return "Evitar", f"Evitar por ahora: {why}."
     # 2a) Castigada y volátil en crecimiento o cíclicas (checklists CR / CI del backtest)
     ckc = getattr(r, "ck", None)
