@@ -2,10 +2,10 @@
  {
   "t": "YM44D",
   "http": 200,
-  "bytes": 120213,
+  "bytes": 126897,
   "fuente_flujo": "texto",
-  "html_Flujo ": "=\"18\" height=\"18\" rx=\"2\" ry=\"2\"/><line x1=\"16\" y1=\"2\" x2=\"16\" y2=\"6\"/><line x1=\"8\" y1=\"2\" x2=\"8\" y2=\"6\"/><line x1=\"3\" y1=\"10\" x2=\"21\" y2=\"10\"/></svg> Flujo de fondos</h2>\n            </div>\n            <div class=\"p2-ct-returns p2-flujo-kpis\">\n                                                                <div class=\"p2-ret\"><span class=\"p2-ret-label\">Vencimiento</span><span class=\"p2-ret-val\">18/06/2035</span></div>\n                                <div class=\"p2-ret\"><span class=\"p2-ret-label\">Próximo pago</span><span class=\"p2-ret-val\">18/06/2027</span></div>\n                               ",
-  "texto_flujo": "s argentinas ADRs argentinos Dólares Cedears ETFs Bonos Letras Opciones Futuros Mercados globales Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Obligación negociable YM44D YM44D YPF 2035 u$s 93,41 -2,29% 20/11 18:45 Anterior 95,60 Apertura 95,20 Máximo 95,20 Mínimo 92,70 Vol. nominal 866.229 Vol. efectivo 814.723,00 Vol. promedio 853.981,95 Volumen % 101,43% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos Vencimiento 18/06/2035 Próximo pago 18/06/2027 Valor residual 100,00% Pagos futuros cada 100 nominales, en dólares. Fecha Interés Amort. Total Saldo 18/06/2027 5,6625 0,00 5,6625 100,00 20/12/2027 3,7750 0,00 3,7750 100,00 19/06/2028 3,7750 0,00 3,7750 100,00 18/12/2028 3,7750 0,00 3,7750 100,00 18/06/2029 3,7750 0,00 3,7750 100,00 18/12/2029 3,7750 0,00 3,7750 100,00 18/06/2030 3,7750 0,00 3,7750 100,00 18/12/2030 3,7750 0,00 3,7750 100,00 18/06/2031 3,7750 0,00 3,7750 100,00 18/12/2031 3,7750 0,00 3,7750 100,00 18/06/2032 3,7750 0,00 3,7750 100,00 20/12/2032 3,7750 0,00 3,775",
+  "html_Flujo ": "=\"18\" height=\"18\" rx=\"2\" ry=\"2\"/><line x1=\"16\" y1=\"2\" x2=\"16\" y2=\"6\"/><line x1=\"8\" y1=\"2\" x2=\"8\" y2=\"6\"/><line x1=\"3\" y1=\"10\" x2=\"21\" y2=\"10\"/></svg> Flujo de fondos</h2>\n            </div>\n            <div class=\"p2-ct-returns p2-flujo-kpis\">\n                                <div class=\"p2-ret\"><span class=\"p2-ret-label\">TIR</span><span class=\"p2-ret-val\">8,63%</span></div>\n                                                <div class=\"p2-ret\"><span class=\"p2-ret-label\">Duration mod.</span><span class=\"p2-ret-val\">6,04</span></div>\n                                                <div class=\"p2-re",
+  "texto_flujo": "gentinas ADRs argentinos Dólares Cedears ETFs Bonos Letras Opciones Futuros Mercados globales Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Obligación negociable YM44D YM44D YPF 2035 u$s 96,00 -0,83% 30/11 18:45 Anterior 96,80 Apertura 99,85 Máximo 99,85 Mínimo 96,00 Vol. nominal 1.103.357 Vol. efectivo 1.062.040,00 Vol. promedio 872.856,28 Volumen % 126,41% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 8,63% Duration mod. 6,04 Vencimiento 18/06/2035 Próximo pago 18/06/2027 Valor residual 100,00% Pagos futuros cada 100 nominales, en dólares. Fecha Interés Amort. Total Saldo 18/06/2027 5,6625 0,00 5,6625 100,00 20/12/2027 3,7750 0,00 3,7750 100,00 19/06/2028 3,7750 0,00 3,7750 100,00 18/12/2028 3,7750 0,00 3,7750 100,00 18/06/2029 3,7750 0,00 3,7750 100,00 18/12/2029 3,7750 0,00 3,7750 100,00 18/06/2030 3,7750 0,00 3,7750 100,00 18/12/2030 3,7750 0,00 3,7750 100,00 18/06/2031 3,7750 0,00 3,7750 100,00 18/12/2031 3,7750 0,00 3,7750 100,00 18/06/2032 3,7750 0,00 3,7750 100,00",
   "n_json": 1,
   "json_claves": [
    [
@@ -22,10 +22,10 @@
  {
   "t": "YM43D",
   "http": 200,
-  "bytes": 128716,
+  "bytes": 135124,
   "fuente_flujo": "texto",
-  "html_Flujo ": "=\"18\" height=\"18\" rx=\"2\" ry=\"2\"/><line x1=\"16\" y1=\"2\" x2=\"16\" y2=\"6\"/><line x1=\"8\" y1=\"2\" x2=\"8\" y2=\"6\"/><line x1=\"3\" y1=\"10\" x2=\"21\" y2=\"10\"/></svg> Flujo de fondos</h2>\n            </div>\n            <div class=\"p2-ct-returns p2-flujo-kpis\">\n                                <div class=\"p2-ret\"><span class=\"p2-ret-label\">TIR</span><span class=\"p2-ret-val\">7,12%</span></div>\n                                                <div class=\"p2-ret\"><span class=\"p2-ret-label\">Duration mod.</span><span class=\"p2-ret-val\">2,92</span></div>\n                                                <div class=\"p2-re",
-  "texto_flujo": "argentinas ADRs argentinos Dólares Cedears ETFs Bonos Letras Opciones Futuros Mercados globales Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Obligación negociable YM43D YM43D YPF 2030 u$s 98,90 -0,05% 20/11 18:45 Anterior 98,95 Apertura 99,85 Máximo 99,85 Mínimo 97,86 Vol. nominal 1.004.541 Vol. efectivo 993.919,00 Vol. promedio 786.173,95 Volumen % 127,78% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 7,12% Duration mod. 2,92 Vencimiento 14/04/2030 Próximo pago 14/01/2027 Valor residual 100,00% Pagos futuros cada 100 nominales, en dólares. Fecha Interés Amort. Total Saldo 14/01/2027 4,1438 0,00 4,1438 100,00 14/07/2027 2,7274 0,00 2,7274 100,00 14/01/2028 2,7726 0,00 2,7726 100,00 14/07/2028 2,7425 0,00 2,7425 100,00 15/01/2029 2,7726 0,00 2,7726 100,00 16/07/2029 2,7274 0,00 2,7274 100,00 14/01/2030 2,7726 0,00 2,7726 100,00 12/04/2030 1,3562 100,00 101,36 0,00 Flujo actualizado al 23/11/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava ",
+  "html_Flujo ": "=\"18\" height=\"18\" rx=\"2\" ry=\"2\"/><line x1=\"16\" y1=\"2\" x2=\"16\" y2=\"6\"/><line x1=\"8\" y1=\"2\" x2=\"8\" y2=\"6\"/><line x1=\"3\" y1=\"10\" x2=\"21\" y2=\"10\"/></svg> Flujo de fondos</h2>\n            </div>\n            <div class=\"p2-ct-returns p2-flujo-kpis\">\n                                <div class=\"p2-ret\"><span class=\"p2-ret-label\">TIR</span><span class=\"p2-ret-val\">7,32%</span></div>\n                                                <div class=\"p2-ret\"><span class=\"p2-ret-label\">Duration mod.</span><span class=\"p2-ret-val\">2,90</span></div>\n                                                <div class=\"p2-re",
+  "texto_flujo": "gentinas ADRs argentinos Dólares Cedears ETFs Bonos Letras Opciones Futuros Mercados globales Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Obligación negociable YM43D YM43D YPF 2030 u$s 97,99 +0,50% 30/11 18:45 Anterior 97,50 Apertura 97,27 Máximo 98,80 Mínimo 96,60 Vol. nominal 1.520.996 Vol. efectivo 1.479.066,00 Vol. promedio 820.509,56 Volumen % 185,37% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 7,32% Duration mod. 2,90 Vencimiento 14/04/2030 Próximo pago 14/01/2027 Valor residual 100,00% Pagos futuros cada 100 nominales, en dólares. Fecha Interés Amort. Total Saldo 14/01/2027 4,1438 0,00 4,1438 100,00 14/07/2027 2,7274 0,00 2,7274 100,00 14/01/2028 2,7726 0,00 2,7726 100,00 14/07/2028 2,7425 0,00 2,7425 100,00 15/01/2029 2,7726 0,00 2,7726 100,00 16/07/2029 2,7274 0,00 2,7274 100,00 14/01/2030 2,7726 0,00 2,7726 100,00 12/04/2030 1,3562 100,00 101,36 0,00 Flujo actualizado al 30/11/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava ",
   "n_json": 1,
   "json_claves": [
    [
@@ -42,10 +42,10 @@
  {
   "t": "YM34D",
   "http": 200,
-  "bytes": 168372,
+  "bytes": 173384,
   "fuente_flujo": "texto",
-  "html_Flujo ": "=\"18\" height=\"18\" rx=\"2\" ry=\"2\"/><line x1=\"16\" y1=\"2\" x2=\"16\" y2=\"6\"/><line x1=\"8\" y1=\"2\" x2=\"8\" y2=\"6\"/><line x1=\"3\" y1=\"10\" x2=\"21\" y2=\"10\"/></svg> Flujo de fondos</h2>\n            </div>\n            <div class=\"p2-ct-returns p2-flujo-kpis\">\n                                <div class=\"p2-ret\"><span class=\"p2-ret-label\">TIR</span><span class=\"p2-ret-val\">8,43%</span></div>\n                                                <div class=\"p2-ret\"><span class=\"p2-ret-label\">Duration mod.</span><span class=\"p2-ret-val\">4,65</span></div>\n                                                <div class=\"p2-re",
-  "texto_flujo": "nas ADRs argentinos Dólares Cedears ETFs Bonos Letras Opciones Futuros Mercados globales Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Obligación negociable YM34D YM34D YPF 2034 U$S 102,85 -2,42% 20/11 18:45 Anterior 105,40 Apertura 105,65 Máximo 106,50 Mínimo 101,85 Vol. nominal 1.153.399 Vol. efectivo 1.190.407,00 Vol. promedio 653.802,32 Volumen % 176,41% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 8,43% Duration mod. 4,65 Vencimiento 17/01/2034 Próximo pago 18/01/2027 Valor residual 100,00% Pagos futuros cada 100 nominales, en dólares. Fecha Interés Amort. Total Saldo 18/01/2027 4,1479 0,00 4,1479 100,00 19/07/2027 4,1479 0,00 4,1479 100,00 17/01/2028 4,0792 0,00 4,0792 100,00 17/07/2028 4,1250 0,00 4,1250 100,00 17/01/2029 4,1250 0,00 4,1250 100,00 17/07/2029 4,1250 0,00 4,1250 100,00 17/01/2030 4,1250 0,00 4,1250 100,00 17/07/2030 4,1250 0,00 4,1250 100,00 17/01/2031 4,1250 0,00 4,1250 100,00 17/07/2031 4,1250 0,00 4,1250 100,00 19/01/2032 4,1708 30,00 34,17 70,00 ",
+  "html_Flujo ": "=\"18\" height=\"18\" rx=\"2\" ry=\"2\"/><line x1=\"16\" y1=\"2\" x2=\"16\" y2=\"6\"/><line x1=\"8\" y1=\"2\" x2=\"8\" y2=\"6\"/><line x1=\"3\" y1=\"10\" x2=\"21\" y2=\"10\"/></svg> Flujo de fondos</h2>\n            </div>\n            <div class=\"p2-ct-returns p2-flujo-kpis\">\n                                <div class=\"p2-ret\"><span class=\"p2-ret-label\">TIR</span><span class=\"p2-ret-val\">8,05%</span></div>\n                                                <div class=\"p2-ret\"><span class=\"p2-ret-label\">Duration mod.</span><span class=\"p2-ret-val\">4,66</span></div>\n                                                <div class=\"p2-re",
+  "texto_flujo": "entinas ADRs argentinos Dólares Cedears ETFs Bonos Letras Opciones Futuros Mercados globales Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Obligación negociable YM34D YM34D YPF 2034 U$S 104,65 -0,81% 30/11 18:45 Anterior 105,50 Apertura 106,00 Máximo 106,20 Mínimo 103,55 Vol. nominal 793.789 Vol. efectivo 829.447,00 Vol. promedio 741.990,11 Volumen % 106,98% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 8,05% Duration mod. 4,66 Vencimiento 17/01/2034 Próximo pago 18/01/2027 Valor residual 100,00% Pagos futuros cada 100 nominales, en dólares. Fecha Interés Amort. Total Saldo 18/01/2027 4,1479 0,00 4,1479 100,00 19/07/2027 4,1479 0,00 4,1479 100,00 17/01/2028 4,0792 0,00 4,0792 100,00 17/07/2028 4,1250 0,00 4,1250 100,00 17/01/2029 4,1250 0,00 4,1250 100,00 17/07/2029 4,1250 0,00 4,1250 100,00 17/01/2030 4,1250 0,00 4,1250 100,00 17/07/2030 4,1250 0,00 4,1250 100,00 17/01/2031 4,1250 0,00 4,1250 100,00 17/07/2031 4,1250 0,00 4,1250 100,00 19/01/2032 4,1708 30,00 34,17 70,00 ",
   "n_json": 1,
   "json_claves": [
    [
@@ -62,10 +62,10 @@
  {
   "t": "PLC7D",
   "http": 200,
-  "bytes": 142583,
+  "bytes": 149576,
   "fuente_flujo": "texto",
-  "html_Flujo ": "=\"18\" height=\"18\" rx=\"2\" ry=\"2\"/><line x1=\"16\" y1=\"2\" x2=\"16\" y2=\"6\"/><line x1=\"8\" y1=\"2\" x2=\"8\" y2=\"6\"/><line x1=\"3\" y1=\"10\" x2=\"21\" y2=\"10\"/></svg> Flujo de fondos</h2>\n            </div>\n            <div class=\"p2-ct-returns p2-flujo-kpis\">\n                                <div class=\"p2-ret\"><span class=\"p2-ret-label\">TIR</span><span class=\"p2-ret-val\">8,71%</span></div>\n                                                <div class=\"p2-ret\"><span class=\"p2-ret-label\">Duration mod.</span><span class=\"p2-ret-val\">6,52</span></div>\n                                                <div class=\"p2-re",
-  "texto_flujo": "cciones argentinas ADRs argentinos Dólares Cedears ETFs Bonos Letras Opciones Futuros Mercados globales Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Obligación negociable PLC7D PLC7D Clase 7 96,50 -2,82% 20/11 18:45 Anterior 99,30 Apertura 99,00 Máximo 99,90 Mínimo 95,40 Vol. nominal 371.000 Vol. efectivo 361.931,00 Vol. promedio 432.105,26 Volumen % 85,86% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 8,71% Duration mod. 6,52 Vencimiento 30/09/2037 Próximo pago 30/03/2027 Valor residual 100,00% Pagos futuros cada 100 nominales, en dólares. Fecha Interés Amort. Total Saldo 30/03/2027 5,6625 0,00 5,6625 100,00 30/09/2027 3,7750 0,00 3,7750 100,00 30/03/2028 3,7750 0,00 3,7750 100,00 02/10/2028 3,7750 0,00 3,7750 100,00 30/03/2029 3,7750 0,00 3,7750 100,00 01/10/2029 3,7750 0,00 3,7750 100,00 01/04/2030 3,7750 0,00 3,7750 100,00 30/09/2030 3,7750 0,00 3,7750 100,00 31/03/2031 3,7750 0,00 3,7750 100,00 30/09/2031 3,7750 0,00 3,7750 100,00 30/03/2032 3,7750 0,00 3,7750 100,00",
+  "html_Flujo ": "=\"18\" height=\"18\" rx=\"2\" ry=\"2\"/><line x1=\"16\" y1=\"2\" x2=\"16\" y2=\"6\"/><line x1=\"8\" y1=\"2\" x2=\"8\" y2=\"6\"/><line x1=\"3\" y1=\"10\" x2=\"21\" y2=\"10\"/></svg> Flujo de fondos</h2>\n            </div>\n            <div class=\"p2-ct-returns p2-flujo-kpis\">\n                                <div class=\"p2-ret\"><span class=\"p2-ret-label\">TIR</span><span class=\"p2-ret-val\">8,28%</span></div>\n                                                <div class=\"p2-ret\"><span class=\"p2-ret-label\">Duration mod.</span><span class=\"p2-ret-val\">6,56</span></div>\n                                                <div class=\"p2-re",
+  "texto_flujo": "cciones argentinas ADRs argentinos Dólares Cedears ETFs Bonos Letras Opciones Futuros Mercados globales Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Obligación negociable PLC7D PLC7D Clase 7 98,60 +0,61% 30/11 18:45 Anterior 98,00 Apertura 99,85 Máximo 99,85 Mínimo 98,50 Vol. nominal 374.000 Vol. efectivo 370.016,00 Vol. promedio 383.833,33 Volumen % 97,44% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 8,28% Duration mod. 6,56 Vencimiento 30/09/2037 Próximo pago 30/03/2027 Valor residual 100,00% Pagos futuros cada 100 nominales, en dólares. Fecha Interés Amort. Total Saldo 30/03/2027 5,6625 0,00 5,6625 100,00 30/09/2027 3,7750 0,00 3,7750 100,00 30/03/2028 3,7750 0,00 3,7750 100,00 02/10/2028 3,7750 0,00 3,7750 100,00 30/03/2029 3,7750 0,00 3,7750 100,00 01/10/2029 3,7750 0,00 3,7750 100,00 01/04/2030 3,7750 0,00 3,7750 100,00 30/09/2030 3,7750 0,00 3,7750 100,00 31/03/2031 3,7750 0,00 3,7750 100,00 30/09/2031 3,7750 0,00 3,7750 100,00 30/03/2032 3,7750 0,00 3,7750 100,00",
   "n_json": 1,
   "json_claves": [
    [
@@ -82,7 +82,7 @@
  {
   "t": "VSCVD",
   "http": 200,
-  "bytes": 167876,
+  "bytes": 172887,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -100,7 +100,7 @@
  {
   "t": "TLCTD",
   "http": 200,
-  "bytes": 151752,
+  "bytes": 158446,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -118,7 +118,7 @@
  {
   "t": "YMCXD",
   "http": 200,
-  "bytes": 166625,
+  "bytes": 171643,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -136,7 +136,7 @@
  {
   "t": "VSCXD",
   "http": 200,
-  "bytes": 135124,
+  "bytes": 141269,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -154,7 +154,7 @@
  {
   "t": "PNXCD",
   "http": 200,
-  "bytes": 166022,
+  "bytes": 171039,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -172,7 +172,7 @@
  {
   "t": "DNCAD",
   "http": 200,
-  "bytes": 126597,
+  "bytes": 133278,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -190,7 +190,7 @@
  {
   "t": "TLCPD",
   "http": 200,
-  "bytes": 167614,
+  "bytes": 172582,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -208,7 +208,7 @@
  {
   "t": "YM38D",
   "http": 200,
-  "bytes": 164642,
+  "bytes": 169655,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -226,7 +226,7 @@
  {
   "t": "VMC1D",
   "http": 200,
-  "bytes": 110579,
+  "bytes": 117273,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -244,7 +244,7 @@
  {
   "t": "PLC4D",
   "http": 200,
-  "bytes": 167280,
+  "bytes": 171973,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -262,7 +262,7 @@
  {
   "t": "TTCDD",
   "http": 200,
-  "bytes": 165600,
+  "bytes": 170619,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -280,7 +280,7 @@
  {
   "t": "IRCPD",
   "http": 200,
-  "bytes": 168856,
+  "bytes": 173851,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -298,7 +298,7 @@
  {
   "t": "YM42D",
   "http": 200,
-  "bytes": 158157,
+  "bytes": 164321,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -316,7 +316,7 @@
  {
   "t": "YMCYD",
   "http": 200,
-  "bytes": 166089,
+  "bytes": 171117,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -334,7 +334,7 @@
  {
   "t": "BACGD",
   "http": 200,
-  "bytes": 165253,
+  "bytes": 170537,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -352,7 +352,7 @@
  {
   "t": "TLCMD",
   "http": 200,
-  "bytes": 166620,
+  "bytes": 171919,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -370,7 +370,7 @@
  {
   "t": "YM37D",
   "http": 200,
-  "bytes": 158686,
+  "bytes": 161943,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -387,7 +387,7 @@
  {
   "t": "PN36D",
   "http": 200,
-  "bytes": 166436,
+  "bytes": 171449,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -405,7 +405,7 @@
  {
   "t": "MCC3D",
   "http": 200,
-  "bytes": 146763,
+  "bytes": 153998,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -423,7 +423,7 @@
  {
   "t": "OLC7D",
   "http": 200,
-  "bytes": 140021,
+  "bytes": 146438,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -441,7 +441,7 @@
  {
   "t": "PLC5D",
   "http": 200,
-  "bytes": 166292,
+  "bytes": 171310,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -459,7 +459,7 @@
  {
   "t": "PN35D",
   "http": 200,
-  "bytes": 165600,
+  "bytes": 170602,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -477,7 +477,7 @@
  {
   "t": "RUCED",
   "http": 200,
-  "bytes": 139150,
+  "bytes": 145843,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -495,7 +495,7 @@
  {
   "t": "MGCRD",
   "http": 200,
-  "bytes": 170800,
+  "bytes": 175814,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -513,7 +513,7 @@
  {
   "t": "MGCOD",
   "http": 200,
-  "bytes": 168846,
+  "bytes": 173605,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -531,7 +531,7 @@
  {
   "t": "DNC7D",
   "http": 200,
-  "bytes": 165956,
+  "bytes": 171238,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -549,7 +549,7 @@
  {
   "t": "RC1CD",
   "http": 200,
-  "bytes": 167360,
+  "bytes": 172647,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -567,7 +567,7 @@
  {
   "t": "TSC4D",
   "http": 200,
-  "bytes": 164553,
+  "bytes": 170632,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -585,7 +585,7 @@
  {
   "t": "YM39D",
   "http": 200,
-  "bytes": 166291,
+  "bytes": 171294,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -603,7 +603,7 @@
  {
   "t": "VSCRD",
   "http": 200,
-  "bytes": 166878,
+  "bytes": 171888,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -621,7 +621,7 @@
  {
   "t": "OLC6D",
   "http": 200,
-  "bytes": 156914,
+  "bytes": 163329,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -639,7 +639,7 @@
  {
   "t": "HJCJD",
   "http": 200,
-  "bytes": 162506,
+  "bytes": 167796,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -657,7 +657,7 @@
  {
   "t": "RCCRD",
   "http": 200,
-  "bytes": 162871,
+  "bytes": 168185,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -675,7 +675,7 @@
  {
   "t": "PLC2D",
   "http": 200,
-  "bytes": 165885,
+  "bytes": 170918,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -693,14 +693,14 @@
  {
   "t": "PFC3C",
   "http": 200,
-  "bytes": 64536,
+  "bytes": 69200,
   "fuente_flujo": "no encontrado",
   "n_json": 0
  },
  {
   "t": "PN38D",
   "http": 200,
-  "bytes": 150880,
+  "bytes": 167756,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -718,7 +718,7 @@
  {
   "t": "TSC3D",
   "http": 200,
-  "bytes": 165748,
+  "bytes": 170759,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -736,7 +736,7 @@
  {
   "t": "LOC5D",
   "http": 200,
-  "bytes": 163718,
+  "bytes": 169005,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -754,7 +754,7 @@
  {
   "t": "BYCHD",
   "http": 200,
-  "bytes": 162055,
+  "bytes": 167350,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -772,7 +772,7 @@
  {
   "t": "MGCTD",
   "http": 200,
-  "bytes": 130612,
+  "bytes": 137021,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -790,7 +790,7 @@
  {
   "t": "SBC2D",
   "http": 200,
-  "bytes": 147304,
+  "bytes": 153975,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -808,7 +808,7 @@
  {
   "t": "YM40D",
   "http": 200,
-  "bytes": 165689,
+  "bytes": 170377,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -826,7 +826,7 @@
  {
   "t": "YMCJD",
   "http": 200,
-  "bytes": 167770,
+  "bytes": 172779,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -844,7 +844,7 @@
  {
   "t": "TTC9D",
   "http": 200,
-  "bytes": 165141,
+  "bytes": 170170,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -862,7 +862,7 @@
  {
   "t": "MGCMD",
   "http": 200,
-  "bytes": 164757,
+  "bytes": 169771,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -878,9 +878,9 @@
   ]
  },
  {
-  "t": "DNC3D",
+  "t": "DNC3C",
   "http": 200,
-  "bytes": 161298,
+  "bytes": 127922,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -897,7 +897,7 @@
  {
   "t": "DNCBD",
   "http": 200,
-  "bytes": 108963,
+  "bytes": 115645,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -915,7 +915,7 @@
  {
   "t": "EAC4D",
   "http": 200,
-  "bytes": 117181,
+  "bytes": 123861,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -933,7 +933,7 @@
  {
   "t": "DNC5D",
   "http": 200,
-  "bytes": 164368,
+  "bytes": 169661,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -951,7 +951,7 @@
  {
   "t": "ARC1D",
   "http": 200,
-  "bytes": 168965,
+  "bytes": 174000,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -969,7 +969,7 @@
  {
   "t": "SBC3D",
   "http": 200,
-  "bytes": 144574,
+  "bytes": 148165,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -987,7 +987,7 @@
  {
   "t": "CP38D",
   "http": 200,
-  "bytes": 139671,
+  "bytes": 146046,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1005,7 +1005,7 @@
  {
   "t": "VSCUD",
   "http": 200,
-  "bytes": 165753,
+  "bytes": 170772,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1023,7 +1023,7 @@
  {
   "t": "VSCTD",
   "http": 200,
-  "bytes": 168314,
+  "bytes": 173323,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1041,7 +1041,7 @@
  {
   "t": "MGCQD",
   "http": 200,
-  "bytes": 164499,
+  "bytes": 169525,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1059,7 +1059,7 @@
  {
   "t": "OZC3D",
   "http": 200,
-  "bytes": 163757,
+  "bytes": 168702,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1077,7 +1077,7 @@
  {
   "t": "XMC1D",
   "http": 200,
-  "bytes": 162671,
+  "bytes": 167977,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1095,7 +1095,7 @@
  {
   "t": "TLCOD",
   "http": 200,
-  "bytes": 164491,
+  "bytes": 169467,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1113,7 +1113,7 @@
  {
   "t": "CS47D",
   "http": 200,
-  "bytes": 164108,
+  "bytes": 169125,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1131,7 +1131,7 @@
  {
   "t": "AFCIC",
   "http": 200,
-  "bytes": 80066,
+  "bytes": 87614,
   "fuente_flujo": "no encontrado",
   "n_json": 1,
   "json_claves": [
@@ -1148,7 +1148,7 @@
  {
   "t": "CAC5D",
   "http": 200,
-  "bytes": 163059,
+  "bytes": 168064,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1166,7 +1166,7 @@
  {
   "t": "BACHD",
   "http": 200,
-  "bytes": 161418,
+  "bytes": 172597,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1184,7 +1184,7 @@
  {
   "t": "RUCDD",
   "http": 200,
-  "bytes": 165920,
+  "bytes": 171199,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1202,7 +1202,7 @@
  {
   "t": "PLC6D",
   "http": 200,
-  "bytes": 138368,
+  "bytes": 144461,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1220,7 +1220,7 @@
  {
   "t": "LDCGD",
   "http": 200,
-  "bytes": 163549,
+  "bytes": 168827,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1238,7 +1238,7 @@
  {
   "t": "LOC6D",
   "http": 200,
-  "bytes": 145077,
+  "bytes": 151779,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1256,7 +1256,7 @@
  {
   "t": "IRCOD",
   "http": 200,
-  "bytes": 165487,
+  "bytes": 170499,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1274,7 +1274,7 @@
  {
   "t": "OT42D",
   "http": 200,
-  "bytes": 167039,
+  "bytes": 172341,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1292,7 +1292,7 @@
  {
   "t": "MTC2D",
   "http": 200,
-  "bytes": 133833,
+  "bytes": 139286,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1310,7 +1310,7 @@
  {
   "t": "TTCAD",
   "http": 200,
-  "bytes": 165260,
+  "bytes": 170288,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1328,7 +1328,7 @@
  {
   "t": "PN43D",
   "http": 200,
-  "bytes": 152673,
+  "bytes": 158829,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1346,7 +1346,7 @@
  {
   "t": "PQCSD",
   "http": 200,
-  "bytes": 165762,
+  "bytes": 171041,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1364,7 +1364,7 @@
  {
   "t": "TTCED",
   "http": 200,
-  "bytes": 144757,
+  "bytes": 149299,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1382,7 +1382,7 @@
  {
   "t": "NPCCD",
   "http": 200,
-  "bytes": 165097,
+  "bytes": 169853,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1400,7 +1400,7 @@
  {
   "t": "YMCID",
   "http": 200,
-  "bytes": 165198,
+  "bytes": 170190,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1418,7 +1418,7 @@
  {
   "t": "CP41D",
   "http": 200,
-  "bytes": 119552,
+  "bytes": 126474,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1436,7 +1436,7 @@
  {
   "t": "ZZC1C",
   "http": 200,
-  "bytes": 98566,
+  "bytes": 103501,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1453,7 +1453,7 @@
  {
   "t": "OZC8D",
   "http": 200,
-  "bytes": 124564,
+  "bytes": 131239,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1468,10 +1468,10 @@
   ]
  },
  {
-  "t": "BYCWD",
+  "t": "BYCWC",
   "http": 200,
-  "bytes": 143188,
-  "fuente_flujo": "texto",
+  "bytes": 69598,
+  "fuente_flujo": "no encontrado",
   "n_json": 1,
   "json_claves": [
    [
@@ -1480,15 +1480,14 @@
     "name",
     "identifier",
     "url",
-    "description",
-    "offers"
+    "description"
    ]
   ]
  },
  {
   "t": "PN41D",
   "http": 200,
-  "bytes": 165110,
+  "bytes": 170131,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1506,7 +1505,7 @@
  {
   "t": "PLC3D",
   "http": 200,
-  "bytes": 164478,
+  "bytes": 169497,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1524,7 +1523,7 @@
  {
   "t": "JNC6D",
   "http": 200,
-  "bytes": 146187,
+  "bytes": 150502,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1541,7 +1540,7 @@
  {
   "t": "LMS8D",
   "http": 200,
-  "bytes": 150302,
+  "bytes": 156273,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1551,14 +1550,15 @@
     "name",
     "identifier",
     "url",
-    "description"
+    "description",
+    "offers"
    ]
   ]
  },
  {
   "t": "MIC4D",
   "http": 200,
-  "bytes": 143558,
+  "bytes": 149979,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1576,7 +1576,7 @@
  {
   "t": "CACBD",
   "http": 200,
-  "bytes": 158821,
+  "bytes": 163851,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1594,7 +1594,7 @@
  {
   "t": "HJCLD",
   "http": 200,
-  "bytes": 129339,
+  "bytes": 136033,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1612,7 +1612,7 @@
  {
   "t": "CS50D",
   "http": 200,
-  "bytes": 154460,
+  "bytes": 160888,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1630,7 +1630,7 @@
  {
   "t": "T641D",
   "http": 200,
-  "bytes": 143404,
+  "bytes": 149408,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1640,14 +1640,15 @@
     "name",
     "identifier",
     "url",
-    "description"
+    "description",
+    "offers"
    ]
   ]
  },
  {
   "t": "MR46D",
   "http": 200,
-  "bytes": 114350,
+  "bytes": 120755,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1665,14 +1666,14 @@
  {
   "t": "NPCDC",
   "http": 200,
-  "bytes": 102986,
+  "bytes": 108229,
   "fuente_flujo": "texto",
   "n_json": 0
  },
  {
   "t": "CACDD",
   "http": 200,
-  "bytes": 141354,
+  "bytes": 147778,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1690,14 +1691,14 @@
  {
   "t": "CS53C",
   "http": 200,
-  "bytes": 76803,
+  "bytes": 81467,
   "fuente_flujo": "texto",
   "n_json": 0
  },
  {
   "t": "LUC5D",
   "http": 200,
-  "bytes": 137181,
+  "bytes": 143848,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1715,7 +1716,7 @@
  {
   "t": "YFCJD",
   "http": 200,
-  "bytes": 167449,
+  "bytes": 172463,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1733,7 +1734,7 @@
  {
   "t": "VSCZD",
   "http": 200,
-  "bytes": 106264,
+  "bytes": 112950,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1751,7 +1752,7 @@
  {
   "t": "RC5CD",
   "http": 200,
-  "bytes": 138770,
+  "bytes": 143641,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1769,7 +1770,7 @@
  {
   "t": "GN49D",
   "http": 200,
-  "bytes": 160526,
+  "bytes": 167218,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1787,7 +1788,7 @@
  {
   "t": "VSCPD",
   "http": 200,
-  "bytes": 164725,
+  "bytes": 169725,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1805,7 +1806,7 @@
  {
   "t": "MCC2D",
   "http": 200,
-  "bytes": 161824,
+  "bytes": 166862,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1823,7 +1824,7 @@
  {
   "t": "HJCKD",
   "http": 200,
-  "bytes": 144688,
+  "bytes": 151384,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1841,7 +1842,7 @@
  {
   "t": "IRCFD",
   "http": 200,
-  "bytes": 163878,
+  "bytes": 168888,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1859,7 +1860,7 @@
  {
   "t": "CS48D",
   "http": 200,
-  "bytes": 164532,
+  "bytes": 169830,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1877,7 +1878,7 @@
  {
   "t": "MCC1D",
   "http": 200,
-  "bytes": 163987,
+  "bytes": 169021,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1895,7 +1896,7 @@
  {
   "t": "MGCND",
   "http": 200,
-  "bytes": 164444,
+  "bytes": 169453,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1913,7 +1914,7 @@
  {
   "t": "WBS3D",
   "http": 200,
-  "bytes": 114341,
+  "bytes": 119564,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1923,15 +1924,14 @@
     "name",
     "identifier",
     "url",
-    "description",
-    "offers"
+    "description"
    ]
   ]
  },
  {
   "t": "CICAD",
   "http": 200,
-  "bytes": 156245,
+  "bytes": 162937,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1949,7 +1949,7 @@
  {
   "t": "HJCID",
   "http": 200,
-  "bytes": 162150,
+  "bytes": 167822,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1967,7 +1967,7 @@
  {
   "t": "YM41D",
   "http": 200,
-  "bytes": 163419,
+  "bytes": 168430,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -1985,7 +1985,7 @@
  {
   "t": "YFCPD",
   "http": 200,
-  "bytes": 105655,
+  "bytes": 109976,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2003,7 +2003,7 @@
  {
   "t": "OTS7D",
   "http": 200,
-  "bytes": 114786,
+  "bytes": 121460,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2021,7 +2021,7 @@
  {
   "t": "VSCYD",
   "http": 200,
-  "bytes": 108673,
+  "bytes": 115354,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2039,7 +2039,7 @@
  {
   "t": "SIC2D",
   "http": 200,
-  "bytes": 138788,
+  "bytes": 145258,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2057,7 +2057,7 @@
  {
   "t": "OTS6D",
   "http": 200,
-  "bytes": 145400,
+  "bytes": 152088,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2075,7 +2075,7 @@
  {
   "t": "MIC3C",
   "http": 200,
-  "bytes": 73066,
+  "bytes": 77730,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2092,7 +2092,7 @@
  {
   "t": "CICBD",
   "http": 200,
-  "bytes": 139684,
+  "bytes": 146366,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2110,7 +2110,7 @@
  {
   "t": "MIC6O",
   "http": 200,
-  "bytes": 143776,
+  "bytes": 149957,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2128,7 +2128,7 @@
  {
   "t": "TTCBD",
   "http": 200,
-  "bytes": 163430,
+  "bytes": 168454,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2146,7 +2146,7 @@
  {
   "t": "PN34D",
   "http": 200,
-  "bytes": 162903,
+  "bytes": 167660,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2164,7 +2164,7 @@
  {
   "t": "YCAMD",
   "http": 200,
-  "bytes": 112847,
+  "bytes": 117162,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2181,7 +2181,7 @@
  {
   "t": "TLCUD",
   "http": 200,
-  "bytes": 135191,
+  "bytes": 141874,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2199,7 +2199,7 @@
  {
   "t": "OTS3D",
   "http": 200,
-  "bytes": 162118,
+  "bytes": 168119,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2217,7 +2217,7 @@
  {
   "t": "TLCQD",
   "http": 200,
-  "bytes": 163509,
+  "bytes": 168810,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2235,7 +2235,7 @@
  {
   "t": "IRCJD",
   "http": 200,
-  "bytes": 163035,
+  "bytes": 168058,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2253,12 +2253,12 @@
  {
   "t": "BGC4C",
   "http": 404,
-  "bytes": 50791
+  "bytes": 50690
  },
  {
   "t": "SNEBD",
   "http": 200,
-  "bytes": 147245,
+  "bytes": 153915,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2276,7 +2276,7 @@
  {
   "t": "OLC5D",
   "http": 200,
-  "bytes": 163423,
+  "bytes": 168423,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2294,7 +2294,7 @@
  {
   "t": "TLCVD",
   "http": 200,
-  "bytes": 109683,
+  "bytes": 113247,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2304,15 +2304,14 @@
     "name",
     "identifier",
     "url",
-    "description",
-    "offers"
+    "description"
    ]
   ]
  },
  {
   "t": "EMC1D",
   "http": 200,
-  "bytes": 161242,
+  "bytes": 166534,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2330,7 +2329,7 @@
  {
   "t": "EAC3D",
   "http": 200,
-  "bytes": 164361,
+  "bytes": 169645,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2348,7 +2347,7 @@
  {
   "t": "SNSDD",
   "http": 200,
-  "bytes": 143033,
+  "bytes": 147945,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2366,7 +2365,7 @@
  {
   "t": "PLC1D",
   "http": 200,
-  "bytes": 164018,
+  "bytes": 169055,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2384,7 +2383,7 @@
  {
   "t": "YFCGD",
   "http": 200,
-  "bytes": 158574,
+  "bytes": 162917,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2402,7 +2401,7 @@
  {
   "t": "OT41D",
   "http": 200,
-  "bytes": 151916,
+  "bytes": 157223,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2420,7 +2419,7 @@
  {
   "t": "CP37D",
   "http": 200,
-  "bytes": 156595,
+  "bytes": 161885,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2438,7 +2437,7 @@
  {
   "t": "OTS2D",
   "http": 200,
-  "bytes": 163533,
+  "bytes": 169091,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2456,7 +2455,7 @@
  {
   "t": "GN47D",
   "http": 200,
-  "bytes": 163771,
+  "bytes": 168806,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2474,7 +2473,7 @@
  {
   "t": "RZABD",
   "http": 200,
-  "bytes": 142815,
+  "bytes": 145344,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2484,15 +2483,14 @@
     "name",
     "identifier",
     "url",
-    "description",
-    "offers"
+    "description"
    ]
   ]
  },
  {
   "t": "YFCID",
   "http": 200,
-  "bytes": 160140,
+  "bytes": 165173,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2510,7 +2508,7 @@
  {
   "t": "SBC1D",
   "http": 200,
-  "bytes": 162344,
+  "bytes": 167617,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2528,7 +2526,7 @@
  {
   "t": "YFCMD",
   "http": 200,
-  "bytes": 164007,
+  "bytes": 168691,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2546,7 +2544,7 @@
  {
   "t": "YFCKC",
   "http": 200,
-  "bytes": 70565,
+  "bytes": 75229,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2563,7 +2561,7 @@
  {
   "t": "CP40D",
   "http": 200,
-  "bytes": 135123,
+  "bytes": 141812,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2581,7 +2579,7 @@
  {
   "t": "YFCLD",
   "http": 200,
-  "bytes": 165898,
+  "bytes": 170593,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2599,7 +2597,7 @@
  {
   "t": "PECND",
   "http": 200,
-  "bytes": 164025,
+  "bytes": 168966,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2617,7 +2615,7 @@
  {
   "t": "PQCRD",
   "http": 200,
-  "bytes": 157879,
+  "bytes": 161079,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2627,15 +2625,14 @@
     "name",
     "identifier",
     "url",
-    "description",
-    "offers"
+    "description"
    ]
   ]
  },
  {
   "t": "LMS7D",
   "http": 200,
-  "bytes": 164092,
+  "bytes": 169359,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2653,7 +2650,7 @@
  {
   "t": "FO4AD",
   "http": 200,
-  "bytes": 127696,
+  "bytes": 133683,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2671,7 +2668,7 @@
  {
   "t": "CIC7C",
   "http": 200,
-  "bytes": 64731,
+  "bytes": 69395,
   "fuente_flujo": "no encontrado",
   "n_json": 1,
   "json_claves": [
@@ -2688,7 +2685,7 @@
  {
   "t": "GN48D",
   "http": 200,
-  "bytes": 145184,
+  "bytes": 150832,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2706,7 +2703,7 @@
  {
   "t": "TTC8D",
   "http": 200,
-  "bytes": 163277,
+  "bytes": 168290,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2724,14 +2721,14 @@
  {
   "t": "CS52C",
   "http": 200,
-  "bytes": 64536,
+  "bytes": 69200,
   "fuente_flujo": "no encontrado",
   "n_json": 0
  },
  {
   "t": "HJCHD",
   "http": 200,
-  "bytes": 156052,
+  "bytes": 161710,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2749,7 +2746,7 @@
  {
   "t": "HJCGD",
   "http": 200,
-  "bytes": 147108,
+  "bytes": 150653,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2759,15 +2756,14 @@
     "name",
     "identifier",
     "url",
-    "description",
-    "offers"
+    "description"
    ]
   ]
  },
  {
   "t": "PFC2D",
   "http": 200,
-  "bytes": 161621,
+  "bytes": 164793,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2777,15 +2773,14 @@
     "name",
     "identifier",
     "url",
-    "description",
-    "offers"
+    "description"
    ]
   ]
  },
  {
   "t": "AERBD",
   "http": 200,
-  "bytes": 162951,
+  "bytes": 168237,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2803,7 +2798,7 @@
  {
   "t": "GYC4D",
   "http": 200,
-  "bytes": 162131,
+  "bytes": 167779,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2821,14 +2816,14 @@
  {
   "t": "ZPC5C",
   "http": 200,
-  "bytes": 64536,
+  "bytes": 69200,
   "fuente_flujo": "no encontrado",
   "n_json": 0
  },
  {
   "t": "PNDCD",
   "http": 200,
-  "bytes": 160036,
+  "bytes": 165044,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2846,7 +2841,7 @@
  {
   "t": "MR47D",
   "http": 200,
-  "bytes": 109458,
+  "bytes": 116120,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2864,7 +2859,7 @@
  {
   "t": "TLCWD",
   "http": 200,
-  "bytes": 142316,
+  "bytes": 149126,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2882,7 +2877,7 @@
  {
   "t": "IRCND",
   "http": 200,
-  "bytes": 160823,
+  "bytes": 165851,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2900,7 +2895,7 @@
  {
   "t": "CIC8D",
   "http": 200,
-  "bytes": 111735,
+  "bytes": 118410,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2918,7 +2913,7 @@
  {
   "t": "CP36D",
   "http": 200,
-  "bytes": 161138,
+  "bytes": 166186,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2936,7 +2931,7 @@
  {
   "t": "PFC4D",
   "http": 200,
-  "bytes": 116721,
+  "bytes": 121614,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2954,7 +2949,7 @@
  {
   "t": "MSSGD",
   "http": 200,
-  "bytes": 158192,
+  "bytes": 163293,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2972,7 +2967,7 @@
  {
   "t": "PN42D",
   "http": 200,
-  "bytes": 163011,
+  "bytes": 168024,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -2990,7 +2985,7 @@
  {
   "t": "CS51D",
   "http": 200,
-  "bytes": 136505,
+  "bytes": 142913,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3008,7 +3003,7 @@
  {
   "t": "DEC2D",
   "http": 200,
-  "bytes": 162504,
+  "bytes": 168075,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3026,7 +3021,7 @@
  {
   "t": "SIC1D",
   "http": 200,
-  "bytes": 158742,
+  "bytes": 161582,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3036,15 +3031,14 @@
     "name",
     "identifier",
     "url",
-    "description",
-    "offers"
+    "description"
    ]
   ]
  },
  {
   "t": "GYC5D",
   "http": 200,
-  "bytes": 155822,
+  "bytes": 161126,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3062,7 +3056,7 @@
  {
   "t": "YFCOD",
   "http": 200,
-  "bytes": 154163,
+  "bytes": 160574,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3080,24 +3074,7 @@
  {
   "t": "YMCZD",
   "http": 200,
-  "bytes": 151221,
-  "fuente_flujo": "texto",
-  "n_json": 1,
-  "json_claves": [
-   [
-    "@context",
-    "@type",
-    "name",
-    "identifier",
-    "url",
-    "description"
-   ]
-  ]
- },
- {
-  "t": "ZPC3D",
-  "http": 200,
-  "bytes": 150903,
+  "bytes": 157978,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3113,9 +3090,26 @@
   ]
  },
  {
+  "t": "ZPC3D",
+  "http": 200,
+  "bytes": 154078,
+  "fuente_flujo": "texto",
+  "n_json": 1,
+  "json_claves": [
+   [
+    "@context",
+    "@type",
+    "name",
+    "identifier",
+    "url",
+    "description"
+   ]
+  ]
+ },
+ {
   "t": "CWC6D",
   "http": 200,
-  "bytes": 111999,
+  "bytes": 117968,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3132,7 +3126,7 @@
  {
   "t": "MSSFD",
   "http": 200,
-  "bytes": 161301,
+  "bytes": 166588,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3150,7 +3144,7 @@
  {
   "t": "CLI1D",
   "http": 200,
-  "bytes": 133927,
+  "bytes": 139206,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3168,12 +3162,12 @@
  {
   "t": "PUC2C",
   "http": 404,
-  "bytes": 50791
+  "bytes": 50690
  },
  {
   "t": "CLSID",
   "http": 200,
-  "bytes": 150481,
+  "bytes": 155424,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3191,7 +3185,7 @@
  {
   "t": "FYC1D",
   "http": 200,
-  "bytes": 136133,
+  "bytes": 142206,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3209,7 +3203,7 @@
  {
   "t": "AFCJD",
   "http": 200,
-  "bytes": 76968,
+  "bytes": 81907,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3226,7 +3220,7 @@
  {
   "t": "AFCKD",
   "http": 200,
-  "bytes": 80756,
+  "bytes": 85695,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3243,7 +3237,7 @@
  {
   "t": "BF39D",
   "http": 200,
-  "bytes": 104292,
+  "bytes": 108525,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3253,15 +3247,14 @@
     "name",
     "identifier",
     "url",
-    "description",
-    "offers"
+    "description"
    ]
   ]
  },
  {
   "t": "BPCTD",
   "http": 200,
-  "bytes": 81254,
+  "bytes": 84436,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3271,15 +3264,14 @@
     "name",
     "identifier",
     "url",
-    "description",
-    "offers"
+    "description"
    ]
   ]
  },
  {
   "t": "BPCUD",
   "http": 200,
-  "bytes": 88243,
+  "bytes": 93884,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3296,7 +3288,7 @@
  {
   "t": "BPCVD",
   "http": 200,
-  "bytes": 94601,
+  "bytes": 98961,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3313,7 +3305,7 @@
  {
   "t": "BVCRD",
   "http": 200,
-  "bytes": 74231,
+  "bytes": 79171,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3330,7 +3322,7 @@
  {
   "t": "BYCXD",
   "http": 200,
-  "bytes": 106123,
+  "bytes": 112555,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3348,7 +3340,7 @@
  {
   "t": "CIC9D",
   "http": 200,
-  "bytes": 138287,
+  "bytes": 141589,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3365,7 +3357,7 @@
  {
   "t": "GN43D",
   "http": 200,
-  "bytes": 147325,
+  "bytes": 150455,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3375,15 +3367,14 @@
     "name",
     "identifier",
     "url",
-    "description",
-    "offers"
+    "description"
    ]
   ]
  },
  {
   "t": "GOC4D",
   "http": 200,
-  "bytes": 157302,
+  "bytes": 163287,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3399,10 +3390,10 @@
   ]
  },
  {
-  "t": "HBCDD",
+  "t": "HBCDC",
   "http": 200,
-  "bytes": 107075,
-  "fuente_flujo": "texto",
+  "bytes": 69395,
+  "fuente_flujo": "no encontrado",
   "n_json": 1,
   "json_claves": [
    [
@@ -3418,7 +3409,7 @@
  {
   "t": "IRCQD",
   "http": 200,
-  "bytes": 106241,
+  "bytes": 112576,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3436,7 +3427,7 @@
  {
   "t": "PN37D",
   "http": 200,
-  "bytes": 164001,
+  "bytes": 169035,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3454,7 +3445,7 @@
  {
   "t": "PQCTD",
   "http": 200,
-  "bytes": 156180,
+  "bytes": 162167,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3472,7 +3463,7 @@
  {
   "t": "PZCGD",
   "http": 200,
-  "bytes": 128013,
+  "bytes": 134699,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3490,7 +3481,7 @@
  {
   "t": "RZ9BC",
   "http": 200,
-  "bytes": 64731,
+  "bytes": 69395,
   "fuente_flujo": "no encontrado",
   "n_json": 1,
   "json_claves": [
@@ -3507,7 +3498,7 @@
  {
   "t": "RZBBD",
   "http": 200,
-  "bytes": 96537,
+  "bytes": 101477,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3524,7 +3515,7 @@
  {
   "t": "RZBCD",
   "http": 200,
-  "bytes": 108969,
+  "bytes": 113909,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3541,7 +3532,7 @@
  {
   "t": "T672D",
   "http": 200,
-  "bytes": 103214,
+  "bytes": 109589,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3559,7 +3550,7 @@
  {
   "t": "VBC1D",
   "http": 200,
-  "bytes": 155550,
+  "bytes": 161110,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3577,7 +3568,7 @@
  {
   "t": "ZPC2D",
   "http": 200,
-  "bytes": 116165,
+  "bytes": 120780,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3592,9 +3583,9 @@
   ]
  },
  {
-  "t": "AEC3D",
+  "t": "MGCVD",
   "http": 200,
-  "bytes": 100321,
+  "bytes": 103520,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3612,7 +3603,7 @@
  {
   "t": "AERDD",
   "http": 200,
-  "bytes": 115394,
+  "bytes": 122741,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3628,9 +3619,9 @@
   ]
  },
  {
-  "t": "BF40D",
+  "t": "LOC7D",
   "http": 200,
-  "bytes": 75017,
+  "bytes": 116901,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3646,95 +3637,149 @@
   ]
  },
  {
-  "t": "BF44C",
+  "t": "MGCUD",
   "http": 200,
-  "bytes": 64536,
-  "fuente_flujo": "no encontrado",
-  "n_json": 0
- },
- {
-  "t": "BF48C",
-  "http": 200,
-  "bytes": 71530,
+  "bytes": 119459,
   "fuente_flujo": "texto",
-  "n_json": 0
+  "n_json": 1,
+  "json_claves": [
+   [
+    "@context",
+    "@type",
+    "name",
+    "identifier",
+    "url",
+    "description",
+    "offers"
+   ]
+  ]
  },
  {
-  "t": "BF49C",
+  "t": "CACED",
   "http": 200,
-  "bytes": 64536,
-  "fuente_flujo": "no encontrado",
-  "n_json": 0
+  "bytes": 88577,
+  "fuente_flujo": "texto",
+  "n_json": 1,
+  "json_claves": [
+   [
+    "@context",
+    "@type",
+    "name",
+    "identifier",
+    "url",
+    "description",
+    "offers"
+   ]
+  ]
+ },
+ {
+  "t": "MR44D",
+  "http": 200,
+  "bytes": 142639,
+  "fuente_flujo": "texto",
+  "n_json": 1,
+  "json_claves": [
+   [
+    "@context",
+    "@type",
+    "name",
+    "identifier",
+    "url",
+    "description",
+    "offers"
+   ]
+  ]
+ },
+ {
+  "t": "AEC3D",
+  "http": 200,
+  "bytes": 106994,
+  "fuente_flujo": "texto",
+  "n_json": 1,
+  "json_claves": [
+   [
+    "@context",
+    "@type",
+    "name",
+    "identifier",
+    "url",
+    "description",
+    "offers"
+   ]
+  ]
+ },
+ {
+  "t": "LQC1D",
+  "http": 200,
+  "bytes": 137023,
+  "fuente_flujo": "texto",
+  "n_json": 1,
+  "json_claves": [
+   [
+    "@context",
+    "@type",
+    "name",
+    "identifier",
+    "url",
+    "description",
+    "offers"
+   ]
+  ]
+ },
+ {
+  "t": "NPCED",
+  "http": 200,
+  "bytes": 133604,
+  "fuente_flujo": "texto",
+  "n_json": 1,
+  "json_claves": [
+   [
+    "@context",
+    "@type",
+    "name",
+    "identifier",
+    "url",
+    "description",
+    "offers"
+   ]
+  ]
  },
  {
   "t": "BF50C",
   "http": 200,
-  "bytes": 64536,
+  "bytes": 69200,
   "fuente_flujo": "no encontrado",
   "n_json": 0
  },
  {
-  "t": "BGC5D",
+  "t": "NPCFC",
   "http": 200,
-  "bytes": 89219,
-  "fuente_flujo": "texto",
-  "n_json": 1,
-  "json_claves": [
-   [
-    "@context",
-    "@type",
-    "name",
-    "identifier",
-    "url",
-    "description"
-   ]
-  ]
- },
- {
-  "t": "BPCWO",
-  "http": 200,
-  "bytes": 77894,
-  "fuente_flujo": "texto",
-  "n_json": 1,
-  "json_claves": [
-   [
-    "@context",
-    "@type",
-    "name",
-    "identifier",
-    "url",
-    "description"
-   ]
-  ]
- },
- {
-  "t": "BPCXD",
-  "http": 200,
-  "bytes": 96279,
-  "fuente_flujo": "texto",
-  "n_json": 1,
-  "json_claves": [
-   [
-    "@context",
-    "@type",
-    "name",
-    "identifier",
-    "url",
-    "description"
-   ]
-  ]
- },
- {
-  "t": "BVCVC",
-  "http": 200,
-  "bytes": 52682,
+  "bytes": 69200,
   "fuente_flujo": "no encontrado",
   "n_json": 0
  },
  {
-  "t": "BYY2D",
+  "t": "JNC7D",
   "http": 200,
-  "bytes": 82158,
+  "bytes": 99942,
+  "fuente_flujo": "texto",
+  "n_json": 1,
+  "json_claves": [
+   [
+    "@context",
+    "@type",
+    "name",
+    "identifier",
+    "url",
+    "description",
+    "offers"
+   ]
+  ]
+ },
+ {
+  "t": "VSCJD",
+  "http": 200,
+  "bytes": 127543,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3752,28 +3797,14 @@
  {
   "t": "BYZ1C",
   "http": 200,
-  "bytes": 64536,
+  "bytes": 69200,
   "fuente_flujo": "no encontrado",
   "n_json": 0
  },
  {
-  "t": "BYZ2C",
+  "t": "HVS1D",
   "http": 200,
-  "bytes": 64536,
-  "fuente_flujo": "no encontrado",
-  "n_json": 0
- },
- {
-  "t": "CACEC",
-  "http": 200,
-  "bytes": 64536,
-  "fuente_flujo": "no encontrado",
-  "n_json": 0
- },
- {
-  "t": "CICDD",
-  "http": 200,
-  "bytes": 107531,
+  "bytes": 158863,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3789,26 +3820,9 @@
   ]
  },
  {
-  "t": "COC4D",
+  "t": "HBCFD",
   "http": 200,
-  "bytes": 103130,
-  "fuente_flujo": "texto",
-  "n_json": 1,
-  "json_claves": [
-   [
-    "@context",
-    "@type",
-    "name",
-    "identifier",
-    "url",
-    "description"
-   ]
-  ]
- },
- {
-  "t": "CWCAD",
-  "http": 200,
-  "bytes": 103268,
+  "bytes": 83747,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
@@ -3824,16 +3838,50 @@
   ]
  },
  {
-  "t": "DEC4C",
-  "http": 200,
-  "bytes": 64536,
-  "fuente_flujo": "no encontrado",
-  "n_json": 0
+  "t": "VSCIC",
+  "http": 404,
+  "bytes": 50690
  },
  {
-  "t": "DKC1D",
+  "t": "MGCED",
   "http": 200,
-  "bytes": 100521,
+  "bytes": 161995,
+  "fuente_flujo": "texto",
+  "n_json": 1,
+  "json_claves": [
+   [
+    "@context",
+    "@type",
+    "name",
+    "identifier",
+    "url",
+    "description",
+    "offers"
+   ]
+  ]
+ },
+ {
+  "t": "SBC4D",
+  "http": 200,
+  "bytes": 123337,
+  "fuente_flujo": "texto",
+  "n_json": 1,
+  "json_claves": [
+   [
+    "@context",
+    "@type",
+    "name",
+    "identifier",
+    "url",
+    "description",
+    "offers"
+   ]
+  ]
+ },
+ {
+  "t": "RC7CD",
+  "http": 200,
+  "bytes": 120494,
   "fuente_flujo": "texto",
   "n_json": 1,
   "json_claves": [
