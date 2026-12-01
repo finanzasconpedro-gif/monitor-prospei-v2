@@ -1,8 +1,30 @@
 {
- "fecha": "2026-11-26",
+ "fecha": "2026-12-01",
  "cargados": [],
- "vencidas_quitadas": 0,
+ "vencidas_quitadas": 1,
  "detalle": [
+  {
+   "url": "https://www.argentina.gob.ar/noticias/resultado-de-la-licitacion-por-efectivo-de-instrumentos-del-tesoro-nacional-denominados-18",
+   "t": "S16F7",
+   "tipo": "NUEVA",
+   "venc_txt": "16 DE FEBRERO DE 2027",
+   "texto": "CAPITALIZABLE EN PESOS CON VENCIMIENTO 16 DE FEBRERO DE 2027 (S16F7 - nueva) (***) $ 7.701.785 $ 7.000.000 $ 7.000.000 2,20% 29,84% $ 7.000.000 LETRA DEL TESORO NACIONAL CAPITALIZABLE EN PESOS CON VENCIMIENTO 16 DE JULIO DE 2027 (S16L7 - nueva) $ 3.969.263 $ 3.795.267 $ 3.795.267 2,50% 34,49% $ 3.795.267 (*) Montos expresados en millones. (**) Representa la tasa efectiva mensual capitalizable desd",
+   "venc": "2027-02-16",
+   "tem": 0.022000000000000002,
+   "fam": "LECAP",
+   "estado": "datos incompletos: no se carga"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/noticias/resultado-de-la-licitacion-por-efectivo-de-instrumentos-del-tesoro-nacional-denominados-18",
+   "t": "S16L7",
+   "tipo": "NUEVA",
+   "venc_txt": "16 DE JULIO DE 2027",
+   "texto": "CAPITALIZABLE EN PESOS CON VENCIMIENTO 16 DE JULIO DE 2027 (S16L7 - nueva) $ 3.969.263 $ 3.795.267 $ 3.795.267 2,50% 34,49% $ 3.795.267 (*) Montos expresados en millones. (**) Representa la tasa efectiva mensual capitalizable desde la fecha de emisión hasta el vencimiento. (***) Al total de las ofertas recibidas al precio de corte se aplicó un factor de prorrateo de 89,5910412688064% b) Instrument",
+   "venc": "2027-07-16",
+   "tem": 0.025,
+   "fam": "LECAP",
+   "estado": "datos incompletos: no se carga"
+  },
   {
    "url": "https://www.argentina.gob.ar/noticias/llamado-licitacion-de-instrumentos-del-tesoro-nacional-denominados-en-pesos-y-en-dolares-17",
    "nota": "sin LECAP/BONCAP reconocibles"
@@ -126,26 +148,6 @@
    "tipo": "REAPERTURA",
    "venc_txt": "15 DE ENERO DE 2027",
    "texto": "CAPITALIZABLE EN PESOS CON VENCIMIENTO 15 DE ENERO DE 2027 (T15E7 - reapertura) $ 2.171.556 $ 1.905.831 $ 2.848.264 $ 1.494,50 29,36% $ 12.482.247 (*) Montos expresados en millones. b) Instrumento a licitar en pesos con ajuste por CER: Instrumento ajustado por CER VNO Ofertado (*) VNO Adjudicado (*) Valor Efectivo Adjudicado (*) Precio de corte por cada VNO $ 1.000 TIREA VNO Total en Circulación (",
-   "venc": "2027-01-15",
-   "fam": "BONCAP",
-   "estado": "ya cargado"
-  },
-  {
-   "url": "https://www.argentina.gob.ar/noticias/llamado-licitacion-de-instrumentos-del-tesoro-nacional-denominados-en-pesos-y-en-dolares-13",
-   "t": "T15E7",
-   "tipo": "REAPERTURA",
-   "venc_txt": "15 DE ENERO DE 2027",
-   "texto": "CAPITALIZABLE EN PESOS CON VENCIMIENTO 15 DE ENERO DE 2027 (T15E7 - reapertura); Instrumento a licitar en pesos con ajuste por CER: b. BONO DEL TESORO NACIONAL EN PESOS CERO CUPÓN CON AJUSTE POR CER VENCIMIENTO 31 DE MAYO DE 2027 (TZXY7 - reapertura); Instrumentos a licitar en pesos a tasa variable: c. BONO DEL TESORO NACIONAL EN PESOS A TASA TAMAR CON VENCIMIENTO 30 DE JULIO DE 2027 (TML27 - reap",
-   "venc": "2027-01-15",
-   "fam": "BONCAP",
-   "estado": "ya cargado"
-  },
-  {
-   "url": "https://www.argentina.gob.ar/noticias/llamado-licitacion-de-instrumentos-del-tesoro-nacional-denominados-en-pesos-y-en-dolares-13",
-   "t": "T15E7",
-   "tipo": "REAPERTURA",
-   "venc_txt": "15 DE ENERO DE 2027",
-   "texto": "CAPITALIZABLE EN PESOS CON VENCIMIENTO 15 DE ENERO DE 2027 (T15E7 - reapertura); 15/1/2027 Precio Será determinado en la licitación Hasta el monto máximo autorizado por la normativa vigente Instrumento a licitar en pesos con ajuste por CER: Instrumento a Licitar Fecha de Vencimiento Parámetro a licitar Precio de colocación por cada VNO $ 1.000 Monto Máximo a Colocar BONO DEL TESORO NACIONAL EN PES",
    "venc": "2027-01-15",
    "fam": "BONCAP",
    "estado": "ya cargado"
