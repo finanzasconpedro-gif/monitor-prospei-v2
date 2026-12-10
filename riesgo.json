@@ -1,20 +1,20 @@
 {
- "valor": 898.0,
- "fecha": "2026-12-08",
+ "valor": 911.0,
+ "fecha": "2026-12-09",
  "fuente": "Ámbito",
- "hora": "08-12-2026",
- "actualizado": "2026-12-08T23:59Z",
+ "hora": "09-12-2026",
+ "actualizado": "2026-12-10T04:02Z",
  "fuentes": [
-  {
-   "valor": 951.0,
-   "fecha": "2026-12-07",
-   "fuente": "ArgentinaDatos"
-  },
   {
    "valor": 898.0,
    "fecha": "2026-12-08",
+   "fuente": "ArgentinaDatos"
+  },
+  {
+   "valor": 911.0,
+   "fecha": "2026-12-09",
    "fuente": "Ámbito",
-   "hora": "08-12-2026"
+   "hora": "09-12-2026"
   }
  ],
  "hist": [
@@ -161,6 +161,10 @@
   {
    "fecha": "2026-12-08",
    "valor": 898.0
+  },
+  {
+   "fecha": "2026-12-09",
+   "valor": 911.0
   }
  ]
 }
