@@ -1,8 +1,12 @@
 {
- "fecha": "2026-12-08",
+ "fecha": "2026-12-11",
  "cargados": [],
  "vencidas_quitadas": 0,
  "detalle": [
+  {
+   "url": "https://www.argentina.gob.ar/noticias/llamado-licitacion-de-instrumentos-del-tesoro-nacional-denominados-en-pesos-y-en-dolares-18",
+   "nota": "sin LECAP/BONCAP reconocibles"
+  },
   {
    "url": "https://www.argentina.gob.ar/noticias/resultado-de-la-licitacion-por-efectivo-de-instrumentos-del-tesoro-nacional-denominados-18",
    "t": "S16F7",
@@ -120,36 +124,6 @@
    "texto": "CAPITALIZABLE EN PESOS CON VENCIMIENTO 29 DE ENERO DE 2027 (S29E7 - reapertura) $ 4.448.291 $ 2.597.093 $ 2.705.963 $ 1.041,92 27,47% $ 4.976.326 (*) Montos expresados en millones. b) Instrumento licitado en pesos a tasa variable: INSTRUMENTO A TASA VARIABLE VNO Ofertado (*) VNO Adjudicado (*) Valor Efectivo Adjudicado (*) Precio de corte por cada VNO $ 1.000 TIREA VNO Total en Circulación (*) BON",
    "venc": "2027-01-29",
    "fam": "LECAP",
-   "estado": "ya cargado"
-  },
-  {
-   "url": "https://www.argentina.gob.ar/noticias/llamado-licitacion-de-instrumentos-del-tesoro-nacional-denominados-en-pesos-y-en-dolares-14",
-   "t": "S29E7",
-   "tipo": "REAPERTURA",
-   "venc_txt": "29 DE ENERO DE 2027",
-   "texto": "CAPITALIZABLE EN PESOS CON VENCIMIENTO 29 DE ENERO DE 2027 (S29E7 - reapertura); Instrumento a licitar en pesos a tasa variable: b. BONO DEL TESORO NACIONAL EN PESOS A TASA TAMAR CON VENCIMIENTO 31 DE AGOSTO DE 2028 (TMG28 - reapertura); Instrumento a licitar en pesos dual CER / TAMAR + 3,00%: c. BONO DEL TESORO NACIONAL EN PESOS DUAL CER / TAMAR CON VENCIMIENTO 14 DE DICIEMBRE DE 2029 (TXMD9 – re",
-   "venc": "2027-01-29",
-   "fam": "LECAP",
-   "estado": "ya cargado"
-  },
-  {
-   "url": "https://www.argentina.gob.ar/noticias/llamado-licitacion-de-instrumentos-del-tesoro-nacional-denominados-en-pesos-y-en-dolares-14",
-   "t": "S29E7",
-   "tipo": "REAPERTURA",
-   "venc_txt": "29 DE ENERO DE 2027",
-   "texto": "CAPITALIZABLE EN PESOS CON VENCIMIENTO 29 DE ENERO DE 2027 (S29E7 - reapertura) 29/1/2027 Precio Será determinado en la licitación Hasta el monto máximo autorizado por la normativa vigente Instrumento a licitar en pesos a tasa variable: Instrumento a Licitar Fecha de Vencimiento Parámetro a licitar Precio de colocación por cada VNO $ 1.000 Monto Máximo a Colocar BONO DEL TESORO NACIONAL EN PESOS A",
-   "venc": "2027-01-29",
-   "fam": "LECAP",
-   "estado": "ya cargado"
-  },
-  {
-   "url": "https://www.argentina.gob.ar/noticias/resultado-de-la-licitacion-por-efectivo-de-instrumentos-del-tesoro-nacional-denominados-13",
-   "t": "T15E7",
-   "tipo": "REAPERTURA",
-   "venc_txt": "15 DE ENERO DE 2027",
-   "texto": "CAPITALIZABLE EN PESOS CON VENCIMIENTO 15 DE ENERO DE 2027 (T15E7 - reapertura) $ 2.171.556 $ 1.905.831 $ 2.848.264 $ 1.494,50 29,36% $ 12.482.247 (*) Montos expresados en millones. b) Instrumento a licitar en pesos con ajuste por CER: Instrumento ajustado por CER VNO Ofertado (*) VNO Adjudicado (*) Valor Efectivo Adjudicado (*) Precio de corte por cada VNO $ 1.000 TIREA VNO Total en Circulación (",
-   "venc": "2027-01-15",
-   "fam": "BONCAP",
    "estado": "ya cargado"
   }
  ]
