@@ -1,8 +1,30 @@
 {
- "fecha": "2026-12-11",
+ "fecha": "2026-12-15",
  "cargados": [],
  "vencidas_quitadas": 0,
  "detalle": [
+  {
+   "url": "https://www.argentina.gob.ar/noticias/resultado-de-la-licitacion-por-efectivo-de-instrumentos-del-tesoro-nacional-denominados-19",
+   "t": "S16A7",
+   "tipo": "NUEVA",
+   "venc_txt": "16 DE ABRIL DE 2027",
+   "texto": "CAPITALIZABLE EN PESOS CON VENCIMIENTO 16 DE ABRIL DE 2027 (S16A7 - nueva) $ 3.870.022 $ 3.723.549 $ 3.723.549 2,36% 32,30% $ 3.723.549 LETRA DEL TESORO NACIONAL CAPITALIZABLE EN PESOS CON VENCIMIENTO 31 DE AGOSTO DE 2027 (S31G7 - nueva) $ 1.910.049 $ 1.863.839 $ 1.863.839 2,60% 36,07% $ 1.863.839 (*) Montos expresados en millones. (**) Representa la tasa efectiva mensual capitalizable desde la fe",
+   "venc": "2027-04-16",
+   "tem": 0.0236,
+   "fam": "LECAP",
+   "estado": "datos incompletos: no se carga"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/noticias/resultado-de-la-licitacion-por-efectivo-de-instrumentos-del-tesoro-nacional-denominados-19",
+   "t": "S31G7",
+   "tipo": "NUEVA",
+   "venc_txt": "31 DE AGOSTO DE 2027",
+   "texto": "CAPITALIZABLE EN PESOS CON VENCIMIENTO 31 DE AGOSTO DE 2027 (S31G7 - nueva) $ 1.910.049 $ 1.863.839 $ 1.863.839 2,60% 36,07% $ 1.863.839 (*) Montos expresados en millones. (**) Representa la tasa efectiva mensual capitalizable desde la fecha de emisión hasta el vencimiento. b) Instrumentos licitados en pesos con ajuste por CER: INSTRUMENTOS AJUSTADOS POR CER VNO Ofertado (*) VNO Adjudicado (*) Val",
+   "venc": "2027-08-31",
+   "tem": 0.026000000000000002,
+   "fam": "LECAP",
+   "estado": "datos incompletos: no se carga"
+  },
   {
    "url": "https://www.argentina.gob.ar/noticias/llamado-licitacion-de-instrumentos-del-tesoro-nacional-denominados-en-pesos-y-en-dolares-18",
    "nota": "sin LECAP/BONCAP reconocibles"
@@ -115,16 +137,6 @@
   {
    "url": "https://www.argentina.gob.ar/noticias/resultado-de-la-licitacion-para-la-conversion-de-la-lelink-d30o6-en-el-marco-del-articulo",
    "nota": "sin LECAP/BONCAP reconocibles"
-  },
-  {
-   "url": "https://www.argentina.gob.ar/noticias/resultado-de-la-licitacion-por-efectivo-de-instrumentos-del-tesoro-nacional-denominados-15",
-   "t": "S29E7",
-   "tipo": "REAPERTURA",
-   "venc_txt": "29 DE ENERO DE 2027",
-   "texto": "CAPITALIZABLE EN PESOS CON VENCIMIENTO 29 DE ENERO DE 2027 (S29E7 - reapertura) $ 4.448.291 $ 2.597.093 $ 2.705.963 $ 1.041,92 27,47% $ 4.976.326 (*) Montos expresados en millones. b) Instrumento licitado en pesos a tasa variable: INSTRUMENTO A TASA VARIABLE VNO Ofertado (*) VNO Adjudicado (*) Valor Efectivo Adjudicado (*) Precio de corte por cada VNO $ 1.000 TIREA VNO Total en Circulación (*) BON",
-   "venc": "2027-01-29",
-   "fam": "LECAP",
-   "estado": "ya cargado"
   }
  ]
 }
