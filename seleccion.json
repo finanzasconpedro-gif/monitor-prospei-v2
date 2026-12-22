@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-12-22",
  "abiertas": [
   {
    "t": "NOW",
@@ -23,6 +23,12 @@
    "t": "SNDK",
    "fecha": "2026-11-25",
    "precio": 94.39,
+   "motivo": "Comprar en partes"
+  },
+  {
+   "t": "UHS",
+   "fecha": "2026-11-25",
+   "precio": 190.57,
    "motivo": "Comprar en partes"
   }
  ],
