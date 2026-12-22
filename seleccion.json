@@ -30,6 +30,12 @@
    "fecha": "2026-11-25",
    "precio": 190.57,
    "motivo": "Comprar en partes"
+  },
+  {
+   "t": "FSLR",
+   "fecha": "2026-11-25",
+   "precio": 147.88,
+   "motivo": "Comprar en partes"
   }
  ],
  "cerradas": []
