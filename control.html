@@ -787,6 +787,7 @@ function renderSelCtl(){
   $$('#sel-bar [data-sf]').forEach(b=>b.onclick=()=>{S.sel.f=b.dataset.sf;renderSelCtl()});
   $$('#tb-sel th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k,c=cols.find(x=>x.k===k);S.sel.sort=[k,S.sel.sort[0]===k?-S.sel.sort[1]:(c.n||k==='sel'?-1:1)];renderSelCtl()});
   $$('#tb-sel [data-pick]').forEach(cb=>cb.onchange=()=>{const t=cb.dataset.pick,d=selCur();
+    if(cb.checked&&(Date.now()-new Date(pxDate+'T23:59:00-03:00'))/864e5>4&&!confirm(`Los datos de esta página son del cierre del ${sdate(pxDate)}. ¿Seguro? (conviene recargar la página antes)`)){cb.checked=false;return}
     if(cb.checked){const rr=by[t],mot=(rr.verdict==='Comprar'||rr.verdict==='Comprar en partes')?rr.verdict:isOvs(rr)?'ovs':(rr.verdict||'');if(!d.abiertas.some(x=>x.t===t))d.abiertas.push({t,fecha:pxDate,precio:+(+rr.p).toFixed(2),motivo:mot});selPut(d,'agrega '+t);return}
     else{const i=d.abiertas.findIndex(x=>x.t===t),x=d.abiertas[i];
       if(x.fecha>=pxDate||confirm(`¿Sacar ${t} sin pasarla al historial? (para venderla y guardar el resultado usá "Cerrar" arriba)`))d.abiertas.splice(i,1);else{cb.checked=true;return}}
@@ -808,6 +809,10 @@ function setCTab(t){$$('.ctab').forEach(b=>b.classList.toggle('on',b.dataset.ct=
 $$('.ctab').forEach(b=>b.onclick=()=>setCTab(b.dataset.ct));
 setCTab(store('ctab')||'sel');
 loadSel();
+/* Si la pestaña queda abierta días, los datos se quedan viejos y al tildar se guardaba la fecha y el precio de esos datos
+   (pasó el 22/12/2026: UHS y FSLR quedaron con el cierre del 25/11). Se recargan al volver a la pestaña y cada 30 minutos. */
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadSel()});
+setInterval(()=>{if(!document.hidden)loadSel()},30*60*1000);
 loadBT();loadLive();initOne();loadRot();
 </script>
 </body>
