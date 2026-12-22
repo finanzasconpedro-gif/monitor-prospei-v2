@@ -209,6 +209,13 @@ footer{max-width:1280px;margin:0 auto;padding:4px 16px 30px;font-size:11.5px;col
       <h2>★ Nuestra selección · elegir</h2>
       <p class="sub">Las acciones que hoy el motor marca como <b>Comprar</b> o <b>Comprar en partes</b>, y las que están en <b>sobreventa con tendencia alcista</b>. Tildá las que PROSPEI recomienda y aparecen en el bloque "★ Nuestra selección" del monitor, arriba de Oportunidades. Al tildar se guarda el precio y la fecha del último cierre del monitor; al cerrar (vender), el precio de salida, y pasa al historial. Con la publicación automática conectada, cada cambio se publica solo (los clientes lo ven en 1 o 2 minutos).</p>
       <div id="sel-now"></div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0 4px">
+        <b>Agregar cualquier acción:</b>
+        <input id="sel-any" list="sel-any-dl" placeholder="Buscá ticker o empresa" autocomplete="off" style="font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);width:min(320px,100%)">
+        <datalist id="sel-any-dl"></datalist>
+        <button class="chip" id="sel-any-add" style="border-color:var(--bestline);font-weight:600">★ Agregar</button>
+        <span class="note">Para sumar una que el monitor hoy no marca para comprar (queda como "selección propia").</span>
+      </div>
       <div class="bar" style="margin:10px 0" id="sel-bar"></div>
       <div class="tw"><table id="tb-sel"></table></div>
     </div>
@@ -695,7 +702,15 @@ const shoy=()=>{const n=new Date(Date.now()-3*3600e3);return n.toISOString().sli
 const VDC={'Comprar':'up','Comprar en partes':'up','Vigilar':'warn','Mantener':'warn','Evitar':'down'};
 async function loadSel(){
   try{
-    const [a,b]=await Promise.all([fetch('data.json?v='+Date.now(),{cache:'no-store'}),fetch('https://raw.githubusercontent.com/finanzasconpedro-gif/monitor-prospei-v2/main/seleccion.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r:fetch('seleccion.json?v='+Date.now(),{cache:'no-store'})).catch(()=>fetch('seleccion.json?v='+Date.now(),{cache:'no-store'}))]);
+    /* La selección se lee de la API de GitHub (con el token): siempre la versión recién publicada. La copia "raw" de
+       GitHub queda en caché hasta 5 minutos, y por eso lo recién eliminado volvía a aparecer al recargar. */
+    const tok=localStorage.getItem('prospei_ghtoken')||'';
+    const api='https://api.github.com/repos/finanzasconpedro-gif/monitor-prospei-v2/contents/seleccion.json?ref=main&t='+Date.now();
+    const raw='https://raw.githubusercontent.com/finanzasconpedro-gif/monitor-prospei-v2/main/seleccion.json?v='+Date.now();
+    const loc=()=>fetch('seleccion.json?v='+Date.now(),{cache:'no-store'});
+    const selF=(tok?fetch(api,{cache:'no-store',headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github.raw+json'}}):fetch(raw,{cache:'no-store'}))
+      .then(r=>r.ok?r:fetch(raw,{cache:'no-store'})).then(r=>r.ok?r:loc()).catch(()=>loc());
+    const [a,b]=await Promise.all([fetch('data.json?v='+Date.now(),{cache:'no-store'}),selF]);
     S.sel.D=await a.json();S.sel.pub=b.ok?await b.json():{abiertas:[],cerradas:[]};
   }catch(e){$('#tb-sel').innerHTML='<tr><td class="note">No se pudo leer data.json.</td></tr>';return}
   renderSelCtl();
@@ -802,6 +817,18 @@ function renderSelCtl(){
     try{localStorage.setItem('prospei_ghtoken',v)}catch(e){}S.sel.st='Conectado: desde ahora cada cambio se publica solo.';renderSelCtl()};
   const off=$('#sel-gh-off');if(off)off.onclick=()=>{if(!confirm('¿Desconectar? Vas a tener que volver a pegar el token para publicar automáticamente.'))return;try{localStorage.removeItem('prospei_ghtoken')}catch(e){}S.sel.st='';renderSelCtl()};
   const pb=$('#sel-pub');if(pb)pb.onclick=()=>{S.sel.msg='actualiza';ghPublish(selCur())};
+  /* buscador libre: cualquier acción del monitor */
+  const dlAny=$('#sel-any-dl');if(dlAny&&dlAny.dataset.n!==String(rows.length)){dlAny.innerHTML=rows.slice().sort((a,b)=>a.t.localeCompare(b.t)).map(r=>`<option value="${esc(r.t)}">${esc((r.name||'')+' · '+(r.verdict||''))}</option>`).join('');dlAny.dataset.n=String(rows.length)}
+  const addAny=()=>{const q=($('#sel-any').value||'').trim().toUpperCase().split(/\s/)[0];if(!q)return;
+    const rr=by[q]||rows.find(r=>(r.name||'').toUpperCase().includes(q));if(!rr){alert('No encuentro "'+q+'" en el monitor.');return}
+    const t=rr.t,d=selCur();if(d.abiertas.some(x=>x.t===t)){alert(t+' ya está en la selección.');return}
+    const buy=rr.verdict==='Comprar'||rr.verdict==='Comprar en partes';
+    if(!buy&&!confirm(`${t} hoy está en "${rr.verdict||'sin veredicto'}" en el monitor. ¿Agregarla igual como selección propia de PROSPEI?`))return;
+    if((Date.now()-new Date(pxDate+'T23:59:00-03:00'))/864e5>4&&!confirm(`Los datos de esta página son del cierre del ${sdate(pxDate)}. ¿Seguro? (conviene recargar la página antes)`))return;
+    const mot=buy?rr.verdict:isOvs(rr)?'ovs':'propia';
+    d.abiertas.push({t,fecha:pxDate,precio:+(+rr.p).toFixed(2),motivo:mot});$('#sel-any').value='';selPut(d,'agrega '+t)};
+  const ab=$('#sel-any-add');if(ab)ab.onclick=addAny;
+  const ai=$('#sel-any');if(ai)ai.onkeydown=e=>{if(e.key==='Enter')addAny()};
   const dlb=$('#sel-dl');if(dlb)dlb.onclick=()=>{const d=selCur(),out={updated:hoy,abiertas:d.abiertas,cerradas:d.cerradas};const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out,null,1)],{type:'application/json'}));a.download='seleccion.json';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)};
   const rb=$('#sel-reset');if(rb)rb.onclick=()=>{if(!confirm('¿Descartar los cambios sin publicar y volver a lo publicado?'))return;store('selDraft',null);try{localStorage.removeItem('prospei_selDraft')}catch(e){}renderSelCtl()};
 }
