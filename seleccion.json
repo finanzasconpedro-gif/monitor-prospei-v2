@@ -30,6 +30,12 @@
    "fecha": "2026-12-21",
    "precio": 153.15,
    "motivo": "propia"
+  },
+  {
+   "t": "NOW",
+   "fecha": "2026-12-21",
+   "precio": 78.59,
+   "motivo": "Comprar en partes"
   }
  ],
  "cerradas": []
