@@ -306,7 +306,9 @@ async function loadLive(){
   const el=$('#live-body');
   try{
     const [a,b]=await Promise.all([fetch('signals.json?v='+Date.now(),{cache:'no-store'}),fetch('data.json?v='+Date.now(),{cache:'no-store'})]);
-    if(!a.ok)throw 0;const L=await a.json(),D=b.ok?await b.json():null;
+    if(!a.ok)throw 0;const L0=await a.json(),D=b.ok?await b.json():null;
+    /* Solo el motor actual (en producción desde el 22/10/2026) y con el precio ajustado por splits cuando corresponde. */
+    const L=L0.filter(e=>e.date>='2026-10-22').map(e=>e.p_adj?{...e,p:e.p_adj,adj:true}:e);
     if(!L.length){el.innerHTML='<p class="note">Todavía no hay señales registradas. Se registran desde la próxima corrida del screener.</p>';return}
     const now={};(D&&D.rows||[]).forEach(r=>now[r.t]=r.p);const spyNow=D&&D.spy&&D.spy.p;const today=new Date();
     const rows=L.map(e=>{const pn=now[e.t],ret=pn&&e.p?pn/e.p-1:null,sr=spyNow&&e.spy?spyNow/e.spy-1:null;
@@ -315,7 +317,7 @@ async function loadLive(){
       return {n:x.length,win:x.filter(r=>r.ret>0).length/x.length,beat:x.filter(r=>r.vs>0).length/x.length,avg:x.reduce((a,r)=>a+r.ret,0)/x.length,vs:x.reduce((a,r)=>a+(r.vs||0),0)/x.length,d:Math.round(x.reduce((a,r)=>a+r.days,0)/x.length)}};
     const tile=(v)=>{const m=sum(v);return `<div class="kpi"><div class="l">${v}</div><div class="v ${m?(m.vs>0?'up':'down'):''}">${m?pct(m.vs,1):'—'}</div><div class="s">${m?`vs. S&amp;P · ${m.n} señales · positivas ${P0(m.win)} · le ganaron ${P0(m.beat)} · promedio ${pct(m.avg,1)} · antigüedad media ${m.d} días`:'sin señales todavía'}</div></div>`};
     el.innerHTML=`<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin:6px 0 10px">${tile('Comprar')}${tile('Comprar en partes')}</div>
-      <p class="note">Desde ${esc(L.reduce((a,e)=>e.date<a?e.date:a,L[0].date).split('-').reverse().join('/'))}. Con menos de 3 meses de antigüedad los resultados son ruido: hay que mirarlos a 6 y 12 meses.</p>
+      <p class="note">Motor actual, desde el 22/10/2026 (las señales anteriores eran de otro motor y no se cuentan). Precios ajustados por splits. Con menos de 3 meses de antigüedad los resultados son ruido: hay que mirarlos a 6 y 12 meses.</p>
       <div class="tw"><table><thead><tr><th>Fecha</th><th>Papel</th><th>Veredicto</th><th>Señal</th><th class="n">Precio entonces</th><th class="n">Hoy</th><th class="n">Resultado</th><th class="n">S&amp;P mismo período</th><th class="n">Diferencia</th><th class="n">Valor justo entonces</th></tr></thead><tbody>
       ${rows.sort((a,b)=>b.date.localeCompare(a.date)).map(r=>`<tr><td>${esc(r.date.split('-').reverse().join('/'))}</td><td><b>${esc(r.t)}</b> <span class="note">${esc(r.sector||'')}</span></td><td>${esc(r.verdict)}</td><td>${setupChip(r.setup)}</td><td class="n">US$ ${fmt(r.p)}</td><td class="n">${r.pn?'US$ '+fmt(r.pn):'—'}</td><td class="n ${cls(r.ret)}">${pct(r.ret,1)}</td><td class="n">${pct(r.sr,1)}</td><td class="n ${cls(r.vs)}">${pct(r.vs,1)}</td><td class="n">${r.fair?'US$ '+fmt(r.fair)+' <span class="note">('+pct(r.fair_up,0)+')</span>':'—'}</td></tr>`).join('')}</tbody></table></div>`;
   }catch(e){el.innerHTML='<p class="note">Todavía no hay registro de señales. Se crea en la próxima corrida del screener (todos los días hábiles a las 18:35).</p>'}
