@@ -742,6 +742,45 @@ async function ghPublish(d){
     }catch(e){S.sel.st='⚠ No se pudo publicar: '+e.message+' Queda guardado como borrador.'}
     renderSelCtl()},1200);
 }
+/* ---- Alta o edición con fecha y precio a elección ----
+   Ahora: precio en vivo de data912 (fecha de hoy) · Último cierre del monitor · Otra fecha (para cargar algo que se
+   recomendó antes o corregir un error): precio sugerido con el cierre semanal de hist.json, editable. */
+async function selLive(t){
+  if(!S.sel.live||Date.now()-S.sel.liveT>60e3){S.sel.live={};S.sel.liveT=Date.now();
+    for(const ep of ['usa_stocks','usa_adrs']){try{const r=await fetch('https://data912.com/live/'+ep,{cache:'no-store'});if(r.ok)(await r.json()).forEach(x=>{if(x&&x.symbol&&x.c>0)S.sel.live[x.symbol]=x})}catch(e){}}}
+  for(const k of [t,t.replace('-','.'),t.replace('-','')]){const x=S.sel.live[k];if(x)return x}return null}
+async function selHistPx(t,date){
+  try{if(!S.sel.hist){const r=await fetch('hist.json?v='+Date.now(),{cache:'no-store'});S.sel.hist=await r.json()}
+    const H=S.sel.hist,c=H.c&&H.c[t];if(!c)return null;let i=H.dates.findIndex(d=>d>=date);if(i<0)i=H.dates.length-1;return c[i]}catch(e){return null}}
+function selDialog(o){   // o: {t,name,verdict,close,closeDate,edit,fecha,precio,onOk}
+  const hoyD=shoy();let el=$('#sel-dlg');if(el)el.remove();
+  el=document.createElement('div');el.id='sel-dlg';
+  el.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.55);display:grid;place-items:center;z-index:99;padding:16px';
+  el.innerHTML=`<div style="background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:18px 20px;width:min(460px,100%);box-shadow:0 20px 60px rgba(0,0,0,.4)">
+    <h3 style="margin:0 0 2px">${o.edit?'Corregir':'Agregar'} ${esc(o.t)}</h3><div class="note" style="margin-bottom:12px">${esc(o.name||'')}${o.verdict?' · hoy: '+esc(o.verdict):''}</div>
+    <label style="display:flex;gap:8px;align-items:flex-start;margin:8px 0;cursor:pointer"><input type="radio" name="sd" value="now" ${o.edit?'':'checked'}><span><b>Precio de ahora</b> · fecha de hoy (${sdate(hoyD)})<br><span class="note" id="sd-now">buscando precio en vivo…</span></span></label>
+    <label style="display:flex;gap:8px;align-items:flex-start;margin:8px 0;cursor:pointer"><input type="radio" name="sd" value="close"><span><b>Último cierre del monitor</b> · ${sdate(o.closeDate)}<br><span class="note">US$ ${fmt(o.close)}</span></span></label>
+    <label style="display:flex;gap:8px;align-items:flex-start;margin:8px 0;cursor:pointer"><input type="radio" name="sd" value="other" ${o.edit?'checked':''}><span><b>Otra fecha</b> (si te olvidaste de cargarla el día que la recomendaste, o para corregir un error)</span></label>
+    <div id="sd-other" style="display:${o.edit?'flex':'none'};gap:8px;align-items:center;flex-wrap:wrap;margin:4px 0 0 26px">
+      <input type="date" id="sd-date" max="${hoyD}" value="${esc(o.fecha||o.closeDate)}" style="font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg,var(--card));color:var(--ink)">
+      US$ <input type="number" id="sd-px" step="0.01" min="0" value="${o.precio!=null?o.precio:''}" style="font:inherit;width:110px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg,var(--card));color:var(--ink)">
+      <div class="note" id="sd-hint" style="width:100%">Precio de entrada: el que figura en la recomendación. Si lo dejás vacío se sugiere el cierre de esa semana (aproximado).</div></div>
+    <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:16px"><button class="chip" id="sd-cancel">Cancelar</button><button class="chip" id="sd-ok" style="border-color:var(--bestline);font-weight:700">${o.edit?'Guardar':'★ Agregar'}</button></div></div>`;
+  document.body.appendChild(el);
+  let live=null;
+  selLive(o.t).then(x=>{live=x;const n=$('#sd-now');if(!n)return;n.textContent=x?`US$ ${fmt(x.c)}${x.pct_change!=null?' ('+(x.pct_change>0?'+':'')+fmt(x.pct_change,2)+'% hoy)':''}`:'sin precio en vivo ahora (usá el último cierre u otra fecha)';
+    if(!x&&!o.edit)el.querySelector('input[value=close]').checked=true});
+  const sel=()=>el.querySelector('input[name=sd]:checked').value;
+  el.querySelectorAll('input[name=sd]').forEach(r=>r.onchange=()=>{$('#sd-other').style.display=sel()==='other'?'flex':'none'});
+  const sug=async()=>{const d=$('#sd-date').value;if(!d)return;const v=await selHistPx(o.t,d);$('#sd-hint').textContent=v?`Cierre de la semana del ${sdate(d)}: aprox. US$ ${fmt(v)}. Si recomendaste a otro precio, escribilo.`:'Sin precio histórico para esa fecha: escribilo a mano.';if(v&&!$('#sd-px').value)$('#sd-px').value=(+v).toFixed(2)};
+  $('#sd-date').onchange=()=>{$('#sd-px').value='';sug()};if(!o.edit)sug();
+  const close=()=>el.remove();$('#sd-cancel').onclick=close;el.onclick=e=>{if(e.target===el)close()};
+  $('#sd-ok').onclick=()=>{const m=sel();let fecha,precio;
+    if(m==='now'){if(!live){alert('No hay precio en vivo ahora: elegí el último cierre u otra fecha.');return}fecha=hoyD;precio=+live.c}
+    else if(m==='close'){fecha=o.closeDate;precio=+o.close}
+    else{fecha=$('#sd-date').value;precio=parseFloat(String($('#sd-px').value).replace(',','.'));if(!fecha||!(precio>0)){alert('Completá la fecha y el precio.');return}if(fecha>hoyD){alert('La fecha no puede ser futura.');return}}
+    close();o.onOk({fecha,precio:+(+precio).toFixed(2)})};
+}
 function selStatus(){const el=$('#sel-st');if(el)el.textContent=S.sel.st}
 function selCur(){const d=store('selDraft');return d||{abiertas:(S.sel.pub.abiertas||[]),cerradas:(S.sel.pub.cerradas||[])}}
 function selPut(d,msg){store('selDraft',JSON.parse(JSON.stringify(d)));S.sel.msg=msg;renderSelCtl();ghPublish(d)}
@@ -766,7 +805,7 @@ function renderSelCtl(){
     </div>
     ${A.length?`<div class="tw" style="margin-bottom:8px"><table><thead><tr><th>Papel</th><th>Veredicto hoy</th><th>Seleccionada</th><th class="n">Precio entrada</th><th class="n">Precio hoy</th><th class="n">Resultado</th><th class="n">Días</th><th></th></tr></thead><tbody>
       ${A.map((x,i)=>{const r=by[x.t],p=r&&r.p,res=p&&x.precio?p/x.precio-1:null;return `<tr><td><b>${esc(x.t)}</b> <span class="note">${esc(r?r.name:'')}</span></td><td>${r&&r.verdict?`<span class="pill ${VDC[r.verdict]||''}">${esc(r.verdict)}</span>`:'—'}</td><td>${sdate(x.fecha)}</td><td class="n">${fmt(x.precio)}</td><td class="n">${fmt(p)}</td><td class="n ${cls(res)}"><b>${pct(res,1)}</b></td><td class="n">${sdays(x.fecha,hoy)}</td>
-        <td style="white-space:nowrap"><button class="chip" data-close="${i}">Cerrar (vender)</button> <button class="chip" data-del="${i}" title="Sacarla de la selección sin pasarla al historial">Eliminar</button></td></tr>`}).join('')}</tbody></table></div>`:'<p class="note">Todavía no hay acciones seleccionadas: tildalas en la tabla de abajo.</p>'}
+        <td style="white-space:nowrap"><button class="chip" data-edit="${i}" title="Cambiar la fecha o el precio de entrada">Corregir</button> <button class="chip" data-close="${i}">Cerrar (vender)</button> <button class="chip" data-del="${i}" title="Sacarla de la selección sin pasarla al historial">Eliminar</button></td></tr>`}).join('')}</tbody></table></div>`:'<p class="note">Todavía no hay acciones seleccionadas: tildalas en la tabla de abajo.</p>'}
     ${C.length?`<details><summary class="note" style="cursor:pointer"><b>Historial</b> · ${C.length} cerrada${C.length>1?'s':''} · ${rs.filter(r=>r>0).length} con ganancia · promedio <b class="${cls(avg)}">${pct(avg,1)}</b></summary>
       <div class="tw" style="margin-top:6px"><table><thead><tr><th>Papel</th><th>Entrada</th><th class="n">Precio</th><th>Salida</th><th class="n">Precio</th><th class="n">Días</th><th class="n">Resultado</th><th></th></tr></thead><tbody>
       ${C.map((x,i)=>{const r=x.precio_out/x.precio-1;return `<tr><td><b>${esc(x.t)}</b></td><td>${sdate(x.fecha)}</td><td class="n">${fmt(x.precio)}</td><td>${sdate(x.fecha_out)}</td><td class="n">${fmt(x.precio_out)}</td><td class="n">${sdays(x.fecha,x.fecha_out)}</td><td class="n ${cls(r)}"><b>${pct(r,1)}</b></td><td><button class="chip" data-cdel="${i}" title="Borrar del historial">✕</button></td></tr>`}).join('')}
@@ -804,11 +843,13 @@ function renderSelCtl(){
   $$('#sel-bar [data-sf]').forEach(b=>b.onclick=()=>{S.sel.f=b.dataset.sf;renderSelCtl()});
   $$('#tb-sel th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k,c=cols.find(x=>x.k===k);S.sel.sort=[k,S.sel.sort[0]===k?-S.sel.sort[1]:(c.n||k==='sel'?-1:1)];renderSelCtl()});
   $$('#tb-sel [data-pick]').forEach(cb=>cb.onchange=()=>{const t=cb.dataset.pick,d=selCur();
-    if(cb.checked&&(Date.now()-new Date(pxDate+'T23:59:00-03:00'))/864e5>4&&!confirm(`Los datos de esta página son del cierre del ${sdate(pxDate)}. ¿Seguro? (conviene recargar la página antes)`)){cb.checked=false;return}
-    if(cb.checked){const rr=by[t],mot=(rr.verdict==='Comprar'||rr.verdict==='Comprar en partes')?rr.verdict:isOvs(rr)?'ovs':(rr.verdict||'');if(!d.abiertas.some(x=>x.t===t))d.abiertas.push({t,fecha:pxDate,precio:+(+rr.p).toFixed(2),motivo:mot});selPut(d,'agrega '+t);return}
+    if(cb.checked){const rr=by[t],mot=(rr.verdict==='Comprar'||rr.verdict==='Comprar en partes')?rr.verdict:isOvs(rr)?'ovs':(rr.verdict||'');cb.checked=false;
+      selDialog({t,name:rr.name,verdict:rr.verdict,close:rr.p,closeDate:pxDate,onOk:({fecha,precio})=>{const d2=selCur();if(!d2.abiertas.some(x=>x.t===t))d2.abiertas.push({t,fecha,precio,motivo:mot});selPut(d2,'agrega '+t)}});return}
     else{const i=d.abiertas.findIndex(x=>x.t===t),x=d.abiertas[i];
       if(x.fecha>=pxDate||confirm(`¿Sacar ${t} sin pasarla al historial? (para venderla y guardar el resultado usá "Cerrar" arriba)`))d.abiertas.splice(i,1);else{cb.checked=true;return}}
     selPut(d,'saca '+t)});
+  $$('#sel-now [data-edit]').forEach(b=>b.onclick=()=>{const i=+b.dataset.edit,x=selCur().abiertas[i],r=by[x.t]||{};
+    selDialog({t:x.t,name:r.name,verdict:r.verdict,close:r.p,closeDate:pxDate,edit:true,fecha:x.fecha,precio:x.precio,onOk:({fecha,precio})=>{const d2=selCur(),k=d2.abiertas.findIndex(y=>y.t===x.t);if(k<0)return;d2.abiertas[k]={...d2.abiertas[k],fecha,precio};selPut(d2,'corrige '+x.t)}})});
   $$('#sel-now [data-close]').forEach(b=>b.onclick=()=>{const d=selCur(),i=+b.dataset.close,x=d.abiertas[i],r=by[x.t];
     const v=prompt(`Precio de salida de ${x.t} (US$):`,r&&r.p?(+r.p).toFixed(2):'');if(v==null)return;const pv=parseFloat(String(v).replace(',','.'));if(!(pv>0))return;
     d.abiertas.splice(i,1);d.cerradas.unshift({...x,fecha_out:hoy,precio_out:pv});selPut(d,'cierra '+x.t)});
@@ -826,9 +867,8 @@ function renderSelCtl(){
     const t=rr.t,d=selCur();if(d.abiertas.some(x=>x.t===t)){alert(t+' ya está en la selección.');return}
     const buy=rr.verdict==='Comprar'||rr.verdict==='Comprar en partes';
     if(!buy&&!confirm(`${t} hoy está en "${rr.verdict||'sin veredicto'}" en el monitor. ¿Agregarla igual como selección propia de PROSPEI?`))return;
-    if((Date.now()-new Date(pxDate+'T23:59:00-03:00'))/864e5>4&&!confirm(`Los datos de esta página son del cierre del ${sdate(pxDate)}. ¿Seguro? (conviene recargar la página antes)`))return;
     const mot=buy?rr.verdict:isOvs(rr)?'ovs':'propia';
-    d.abiertas.push({t,fecha:pxDate,precio:+(+rr.p).toFixed(2),motivo:mot});$('#sel-any').value='';selPut(d,'agrega '+t)};
+    selDialog({t,name:rr.name,verdict:rr.verdict,close:rr.p,closeDate:pxDate,onOk:({fecha,precio})=>{const d2=selCur();if(!d2.abiertas.some(x=>x.t===t))d2.abiertas.push({t,fecha,precio,motivo:mot});$('#sel-any').value='';selPut(d2,'agrega '+t)}})};
   const ab=$('#sel-any-add');if(ab)ab.onclick=addAny;
   const ai=$('#sel-any');if(ai)ai.onkeydown=e=>{if(e.key==='Enter')addAny()};
   const dlb=$('#sel-dl');if(dlb)dlb.onclick=()=>{const d=selCur(),out={updated:hoy,abiertas:d.abiertas,cerradas:d.cerradas};const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out,null,1)],{type:'application/json'}));a.download='seleccion.json';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)};
