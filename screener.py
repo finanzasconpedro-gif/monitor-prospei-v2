@@ -1370,13 +1370,24 @@ def no_nan(x):
     return x
 
 
+def ny_now():
+    from zoneinfo import ZoneInfo
+    return dt.datetime.now(ZoneInfo("America/New_York"))
+
+
+def market_closed_today():
+    """True si en Nueva York ya pasaron las 16:15 (cierre + 15 minutos), o si hoy no es día hábil."""
+    n = ny_now()
+    return n.weekday() >= 5 or (n.hour, n.minute) >= (16, 15)
+
+
 def expected_session():
-    """Última rueda que ya debería estar cerrada: hoy si es día hábil y pasaron las 17:30 de Argentina
-    (cierre de Nueva York + 30 minutos), si no el día hábil anterior. No contempla feriados de EE.UU.
-    (en un feriado solo se pierden unos minutos en reintentos)."""
-    now = dt.datetime.now(dt.timezone(dt.timedelta(hours=-3)))
+    """Última rueda que ya debería estar cerrada: hoy si es día hábil y ya cerró Nueva York (con 30 minutos de
+    margen, en hora de Nueva York: sirve en invierno y en verano), si no el día hábil anterior. No contempla
+    feriados de EE.UU. (en un feriado solo se pierden unos minutos en reintentos)."""
+    now = ny_now()
     d = now.date()
-    if not (d.weekday() < 5 and (now.hour, now.minute) >= (17, 30)):
+    if not (d.weekday() < 5 and (now.hour, now.minute) >= (16, 30)):
         d -= dt.timedelta(days=1)
     while d.weekday() >= 5:
         d -= dt.timedelta(days=1)
@@ -1775,7 +1786,7 @@ SIGNAL_LOG = "signals.json"
 SIGNAL_GAP_DAYS = 30     # la misma acción con el mismo veredicto cuenta como señal nueva recién después de 30 días
 
 
-def save_signals(df, spy, path=SIGNAL_LOG):
+def save_signals(df, spy, series=None, path=SIGNAL_LOG):
     """Registro permanente de cada "Comprar" y "Comprar en partes" real, para medirlos más adelante."""
     try:
         with open(path, encoding="utf-8") as f:
@@ -1790,6 +1801,24 @@ def save_signals(df, spy, path=SIGNAL_LOG):
     #    papeles que hoy se excluyen por el mismo motivo.
     malos = {"SNDK", "AES"} | set(STALE)
     log = [e for e in log if e.get("date") != "2026-11-20" and not (e.get("t") in malos and e.get("date", "") >= "2026-11-20")]
+    # Splits: el precio guardado es el de ese día, sin ajustar. Si después la acción se divide (SNDK en noviembre de
+    # 2026), el resultado da -90% sin serlo. Se compara con el cierre ajustado de esa fecha y, si difiere más de 35%,
+    # se guarda el precio ajustado aparte (p_adj), que es el que usan las estadísticas.
+    if series:
+        for e in log:
+            sr = series.get(e.get("t"))
+            if sr is None or not e.get("p"):
+                continue
+            try:
+                v = sr.loc[:pd.Timestamp(e["date"])].dropna()
+                if len(v):
+                    a = float(v.iloc[-1])
+                    if a > 0 and abs(a / e["p"] - 1) > 0.35:
+                        e["p_adj"] = r2(a, 2)
+                    else:
+                        e.pop("p_adj", None)
+            except Exception:
+                pass
     last = {}
     for e in log:
         last[(e["t"], e["verdict"])] = max(last.get((e["t"], e["verdict"]), ""), e["date"])
@@ -2010,6 +2039,25 @@ def main():
                     pass
             time.sleep(1)
         print(f"  Reintento {intento + 1}: rueda agregada en {added2} papeles")
+    # Rueda en curso: GitHub a veces lanza la corrida con muchas horas de demora y cae en horario de mercado (pasó el
+    # 1/12/2026 a las 14:34 de Argentina). Yahoo entrega entonces la rueda de hoy a medio hacer: se descarta, para que
+    # el análisis use siempre cierres (el motor se validó con cierres).
+    if not market_closed_today():
+        hoy_ny = ny_now().date()
+        cortadas = 0
+        for x in list(series):
+            try:
+                if pd.Timestamp(series[x].index[-1]).date() == hoy_ny:
+                    series[x] = series[x].iloc[:-1]
+                    c, v = prices[x]
+                    prices[x] = (c[:-1], v[:-1])
+                    if x in hilo:
+                        hilo[x] = (hilo[x][0].iloc[:-1], hilo[x][1].iloc[:-1])
+                    cortadas += 1
+            except Exception:
+                pass
+        if cortadas:
+            print(f"Mercado abierto: se descarta la rueda en curso ({hoy_ny}) en {cortadas} papeles")
     global ASOF
     try:
         ASOF = pd.Timestamp(series[BENCH].index[-1]).strftime("%Y-%m-%d")
@@ -2108,7 +2156,7 @@ def main():
         json.dump(no_nan(to_json(df, len(syms), spy, etfs, vm_dates, macro)), f, ensure_ascii=False,
                   separators=(",", ":"), allow_nan=False)
     print("OK data.json:", len(df), "papeles. Top:", list(df[df["rank"].notna()].t))
-    save_signals(df, spy)
+    save_signals(df, spy, series)
     save_hist(series, list(df.t), hilo)
     save_fwd(df)
 
