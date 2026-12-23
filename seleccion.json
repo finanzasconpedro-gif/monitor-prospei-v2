@@ -30,6 +30,12 @@
    "fecha": "2026-12-21",
    "precio": 78.59,
    "motivo": "Comprar en partes"
+  },
+  {
+   "t": "SNDK",
+   "fecha": "2026-12-21",
+   "precio": 91.85,
+   "motivo": "propia"
   }
  ],
  "cerradas": []
