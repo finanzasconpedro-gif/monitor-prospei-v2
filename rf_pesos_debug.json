@@ -1,7 +1,7 @@
 {
- "cer_url": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/30?desde=2026-08-28&hasta=2026-12-26&limit=500",
+ "cer_url": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/30?desde=2026-08-31&hasta=2026-12-29&limit=500",
  "cer_n": 121,
- "tamar_url": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/44?desde=2026-08-28&hasta=2026-12-26&limit=500",
+ "tamar_url": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/44?desde=2026-08-31&hasta=2026-12-29&limit=500",
  "tamar_n": 77,
  "candidatos": [
   "CUAP",
@@ -9,7 +9,6 @@
   "D12M7",
   "D15E7",
   "D29E7",
-  "D30N6",
   "D30N7",
   "D31M7",
   "DICP",
@@ -24,7 +23,6 @@
   "TMG28",
   "TML27",
   "TMVE8",
-  "TTD26",
   "TX28",
   "TX31",
   "TXMD8",
@@ -53,7 +51,7 @@
   {
    "t": "CUAP",
    "http": 200,
-   "nombre": "CUAP",
+   "nombre": "Cuasipar en $ 2045",
    "tipo": "CER",
    "n_flujos": 39
   },
@@ -61,92 +59,84 @@
    "t": "D10Y7",
    "http": 200,
    "nombre": "D10Y7",
-   "texto_flujo": "ntes Escribinos por WhatsApp Nuestros servicios ¿Qué ofrecemos? Aranceles Cotizaciones Acciones argentinas ADRs argentinos Dólares Cedears ETFs Bonos Letras Opciones Futuros Mercados globales Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono D10Y7 D10Y7 D10Y7 Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 4,86% Duration mod. 0,35 Vencimiento 10/05/2027 Próximo pago 10/05/2027 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 25/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 10/05/2027 0,00 162.992,77 162.992,77 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad dewis2024 21/12/2026 · 17:15 che, y el bobina que hacía el minuto a minuto con el RP, el retard de las explosiones y el otro sin luces del helicóptero... DÓNDE ESTÁN ????? ElCont@dor 21/12/2026 · 18:54 Los ADRs treparon hasta 4%, mientras el riesgo país perforó los 800 puntos y tocó nuevo mínimo desde octubre + Agregar ámbito en Google Los títulos soberanos argentinos volvieron a subir tras la confirmación de la ejecución de parte del swap con China y dieron c",
+   "texto_flujo": "ntes Escribinos por WhatsApp Nuestros servicios ¿Qué ofrecemos? Aranceles Cotizaciones Acciones argentinas ADRs argentinos Dólares Cedears ETFs Bonos Letras Opciones Futuros Mercados globales Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono D10Y7 D10Y7 D10Y7 Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 4,86% Duration mod. 0,35 Vencimiento 10/05/2027 Próximo pago 10/05/2027 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 28/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 10/05/2027 0,00 162.999,60 162.999,60 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad dewis2024 21/12/2026 · 17:15 che, y el bobina que hacía el minuto a minuto con el RP, el retard de las explosiones y el otro sin luces del helicóptero... DÓNDE ESTÁN ????? ElCont@dor 21/12/2026 · 18:54 Los ADRs treparon hasta 4%, mientras el riesgo país perforó los 800 puntos y tocó nuevo mínimo desde octubre + Agregar ámbito en Google Los títulos soberanos argentinos volvieron a subir tras la confirmación de la ejecución de parte del swap con China y dieron c",
    "tipo": "DL",
    "n_flujos": 1
   },
   {
    "t": "D12M7",
    "http": 200,
-   "nombre": "D12M7",
-   "texto_flujo": " Escribinos por WhatsApp Nuestros servicios ¿Qué ofrecemos? Aranceles Cotizaciones Acciones argentinas ADRs argentinos Dólares Cedears ETFs Bonos Letras Opciones Futuros Mercados globales Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono D12M7 D12M7 LETRA DEL Histórico Gráficos avanzados en Rava Mercado Flujo de fondos Vencimiento 12/05/2027 Próximo pago 12/05/2027 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 25/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 12/05/2027 0,00 162.992,77 162.992,77 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad BH!! 17/12/2026 · 16:44 Muchas gracias por aclarar! Estaba sacando cuentas que si bancos estan a punto de seguir siendo regulados abajo, ypf la estamos esperando al valor que usted dijo, todo me indicaba mas baja! Claramente me estoy equivocando en mi interpretación! Y me dejas mas tranquilo en pensar que puede haber un nuevo maximo... GRACIAS!!!! javi 17/12/2026 · 19:11 Estimado Sr y amigo BH los bcos no escaparan a la regulación mas abajo como y cuando sera no lo se , si en el corto ant",
+   "nombre": "LETRA DEL",
+   "texto_flujo": "lances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono D12M7 D12M7 LETRA DEL 160.800,00 -0,31% 28/12 18:45 Anterior 161.300,00 Apertura 162.990,00 Máximo 163.260,00 Mínimo 160.000,00 Vol. nominal 1.119.014 Vol. efectivo 1.798.600.445,00 Vol. promedio 463.545,67 Volumen % 241,40% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos Vencimiento 12/05/2027 Próximo pago 12/05/2027 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 28/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 12/05/2027 0,00 162.999,60 162.999,60 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad javi 18/12/2026 · 11:46 Antes que nada vio lo del ceo Sr Marín ? siga de cerca YPFTROLERA que están buscando como regular Mas abajo alguna se van a mandar, en la mesa del Sr Mercado se comenta , parece que los interesados no quieren pagar estos precios antes de un rebotín Pero que buena interpretación , solo una cosa el rebote que de no es el segundo rebote mas importante sera para meter agujazo eso si no mete primero la regulación abajo , ahora le paso la escala y el grafico del Sr Merva",
    "tipo": "DL",
    "n_flujos": 1
   },
   {
    "t": "D15E7",
    "http": 200,
-   "nombre": "D15E7",
-   "texto_flujo": "e bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono D15E7 D15E7 Lelink u$s-linked 0% vto 15.01.27 163.000,00 +0,40% 24/12 17:58 Anterior 162.350,00 Apertura 162.200,00 Máximo 163.000,00 Mínimo 162.130,00 Vol. nominal 19.540.034 Vol. efectivo 31.685.739.737,00 Vol. promedio 107.174.173,95 Volumen % 18,23% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos Vencimiento 15/01/2027 Próximo pago 15/01/2027 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 25/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 15/01/2027 0,00 162.992,77 162.992,77 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad dewis2024 21/12/2026 · 17:15 che, y el bobina que hacía el minuto a minuto con el RP, el retard de las explosiones y el otro sin luces del helicóptero... DÓNDE ESTÁN ????? ElCont@dor 21/12/2026 · 18:54 Los ADRs treparon hasta 4%, mientras el riesgo país perforó los 800 puntos y tocó nuevo mínimo desde octubre + Agregar ámbito en Google Los títulos soberanos argentinos volvieron a subir tras la confirmación de la ejecución de parte del swap con China y dieron continuidad al repunte iniciad",
+   "nombre": "Lelink u$s-linked 0% vto 15.01.27",
+   "texto_flujo": "de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono D15E7 D15E7 Lelink u$s-linked 0% vto 15.01.27 162.200,00 -0,49% 28/12 18:45 Anterior 163.000,00 Apertura 162.030,00 Máximo 162.660,00 Mínimo 162.020,00 Vol. nominal 55.408.631 Vol. efectivo 89.977.263.748,00 Vol. promedio 97.890.071,68 Volumen % 56,60% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos Vencimiento 15/01/2027 Próximo pago 15/01/2027 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 28/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 15/01/2027 0,00 162.999,60 162.999,60 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad dewis2024 21/12/2026 · 17:15 che, y el bobina que hacía el minuto a minuto con el RP, el retard de las explosiones y el otro sin luces del helicóptero... DÓNDE ESTÁN ????? ElCont@dor 21/12/2026 · 18:54 Los ADRs treparon hasta 4%, mientras el riesgo país perforó los 800 puntos y tocó nuevo mínimo desde octubre + Agregar ámbito en Google Los títulos soberanos argentinos volvieron a subir tras la confirmación de la ejecución de parte del swap con China y dieron continuidad al repunte iniciad",
    "tipo": "DL",
    "n_flujos": 1
   },
   {
    "t": "D29E7",
    "http": 200,
-   "nombre": "D29E7",
-   "texto_flujo": "nces de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono D29E7 D29E7 LETRA DEL 166.400,00 +2,65% 24/12 17:58 Anterior 162.100,00 Apertura 162.300,00 Máximo 166.400,00 Mínimo 161.790,00 Vol. nominal 2.000.725 Vol. efectivo 3.237.690.970,00 Vol. promedio 116.067.453,57 Volumen % 1,72% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos Vencimiento 29/01/2027 Próximo pago 29/01/2027 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 25/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 29/01/2027 0,00 162.992,77 162.992,77 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad BH!! 17/12/2026 · 16:44 Muchas gracias por aclarar! Estaba sacando cuentas que si bancos estan a punto de seguir siendo regulados abajo, ypf la estamos esperando al valor que usted dijo, todo me indicaba mas baja! Claramente me estoy equivocando en mi interpretación! Y me dejas mas tranquilo en pensar que puede haber un nuevo maximo... GRACIAS!!!! javi 17/12/2026 · 19:11 Estimado Sr y amigo BH los bcos no escaparan a la regulación mas abajo como y cuando sera no lo se , si en el corto ant",
+   "nombre": "LETRA DEL",
+   "texto_flujo": "es de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono D29E7 D29E7 LETRA DEL 162.000,00 -2,64% 28/12 18:45 Anterior 166.400,00 Apertura 163.880,00 Máximo 163.880,00 Mínimo 162.000,00 Vol. nominal 23.697.493 Vol. efectivo 38.422.840.386,00 Vol. promedio 73.583.738,37 Volumen % 32,20% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos Vencimiento 29/01/2027 Próximo pago 29/01/2027 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 28/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 29/01/2027 0,00 162.999,60 162.999,60 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad javi 18/12/2026 · 11:46 Antes que nada vio lo del ceo Sr Marín ? siga de cerca YPFTROLERA que están buscando como regular Mas abajo alguna se van a mandar, en la mesa del Sr Mercado se comenta , parece que los interesados no quieren pagar estos precios antes de un rebotín Pero que buena interpretación , solo una cosa el rebote que de no es el segundo rebote mas importante sera para meter agujazo eso si no mete primero la regulación abajo , ahora le paso la escala y el grafico del Sr Merva",
    "tipo": "DL",
    "n_flujos": 1
-  },
-  {
-   "t": "D30N6",
-   "http": 200,
-   "nombre": "D30N6",
-   "texto_flujo": " D30N6 LETRA DEL | Cotizaciones | Rava Bursátil $refs.searchInput && $refs.searchInput.focus())\"> Abrí tu cuenta Clientes Abrí tu cuenta Clientes Escribinos por WhatsApp Nuestros servicios ¿Qué ofrecemos? Aranceles Cotizaciones Acciones argentinas ADRs argentinos Dólares Cedears ETFs Bonos Letras Opciones Futuros Mercados globales Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono D30N6 D30N6 LETRA DEL Histórico Gráficos avanzados en Rava Mercado Comunidad Rava Ir a la Comunidad BH!! 17/12/2026 · 16:44 Muchas gracias por aclarar! Estaba sacando cuentas que si bancos estan a punto de seguir siendo regulados abajo, ypf la estamos esperando al valor que usted dijo, todo me indicaba mas baja! Claramente me estoy equivocando en mi interpretación! Y me dejas mas tranquilo en pensar que puede haber un ",
-   "tipo": "DL",
-   "n_flujos": 0
   },
   {
    "t": "D30N7",
    "http": 200,
    "nombre": "D30N7",
-   "texto_flujo": " D30N7 | Cotizaciones | Rava Bursátil $refs.searchInput && $refs.searchInput.focus())\"> Abrí tu cuenta Clientes Abrí tu cuenta Clientes Escribinos por WhatsApp Nuestros servicios ¿Qué ofrecemos? Aranceles Cotizaciones Acciones argentinas ADRs argentinos Dólares Cedears ETFs Bonos Letras Opciones Futuros Mercados globales Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres D30N7 D30N7 Histórico 10 días 1 mes 1 año Año hasta hoy Máximo Histórico completo Comunidad Rava Ir a la Comunidad BH!! 17/12/2026 · 16:44 Muchas gracias por aclarar! Estaba sacando cuentas que si bancos estan a punto de seguir siendo regulados abajo, ypf la estamos esperando al valor que usted dijo, todo me indicaba mas baja! Claramente me estoy equivocando en mi interpretación! Y me dejas mas tranquilo en pensar que puede haber un ",
+   "texto_flujo": " D30N7 $152.000 (-0,65%) | Cotizaciones | Rava Bursátil $refs.searchInput && $refs.searchInput.focus())\"> Abrí tu cuenta Clientes Abrí tu cuenta Clientes Escribinos por WhatsApp Nuestros servicios ¿Qué ofrecemos? Aranceles Cotizaciones Acciones argentinas ADRs argentinos Dólares Cedears ETFs Bonos Letras Opciones Futuros Mercados globales Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres D30N7 D30N7 152.000,00 -0,65% 28/12 18:45 Anterior 152.990,00 Apertura 152.000,00 Máximo 152.000,00 Mínimo 152.000,00 Vol. nominal 500.000 Vol. efectivo 760.000.000,00 Vol. promedio 3.371.357,13 Volumen % 14,83% Histórico 10 días 1 mes 1 año Año hasta hoy Máximo Histórico completo Comunidad Rava Ir a la Comunidad javi 18/12/2026 · 11:46 Antes que nada vio lo del ceo Sr Marín ? siga de cerca YPFTROLERA que están busc",
    "tipo": "DL",
    "n_flujos": 0
   },
   {
    "t": "D31M7",
    "http": 200,
-   "nombre": "D31M7",
-   "texto_flujo": "Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono D31M7 D31M7 LELINK u$s-linked 0% Vto. 31.03.2027 161.000,00 +0,34% 24/12 17:58 Anterior 160.450,00 Apertura 159.300,00 Máximo 161.000,00 Mínimo 159.200,00 Vol. nominal 2.598 Vol. efectivo 4.137.240,00 Vol. promedio 3.164.950,14 Volumen % 0,08% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 6,39% Duration mod. 0,24 Vencimiento 31/03/2027 Próximo pago 31/03/2027 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 25/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 31/03/2027 0,00 162.992,77 162.992,77 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad dewis2024 21/12/2026 · 17:15 che, y el bobina que hacía el minuto a minuto con el RP, el retard de las explosiones y el otro sin luces del helicóptero... DÓNDE ESTÁN ????? ElCont@dor 21/12/2026 · 18:54 Los ADRs treparon hasta 4%, mientras el riesgo país perforó los 800 puntos y tocó nuevo mínimo desde octubre + Agregar ámbito en Google Los títulos soberanos argentinos volvieron a subir tras la confirmación de la ejecución de parte del swap con China y dieron c",
+   "nombre": "LELINK u$s-linked 0% Vto. 31.03.2027",
+   "texto_flujo": "e bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono D31M7 D31M7 LELINK u$s-linked 0% Vto. 31.03.2027 160.690,00 -0,19% 28/12 18:45 Anterior 161.000,00 Apertura 161.400,00 Máximo 161.850,00 Mínimo 160.000,00 Vol. nominal 4.420.150 Vol. efectivo 7.088.193.682,00 Vol. promedio 3.366.700,37 Volumen % 131,29% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 5,24% Duration mod. 0,24 Vencimiento 31/03/2027 Próximo pago 31/03/2027 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 28/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 31/03/2027 0,00 162.999,60 162.999,60 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad dewis2024 21/12/2026 · 17:15 che, y el bobina que hacía el minuto a minuto con el RP, el retard de las explosiones y el otro sin luces del helicóptero... DÓNDE ESTÁN ????? ElCont@dor 21/12/2026 · 18:54 Los ADRs treparon hasta 4%, mientras el riesgo país perforó los 800 puntos y tocó nuevo mínimo desde octubre + Agregar ámbito en Google Los títulos soberanos argentinos volvieron a subir tras la confirmación de la ejecución de parte del swap con China y dieron c",
    "tipo": "DL",
    "n_flujos": 1
   },
   {
    "t": "DICP",
    "http": 200,
-   "nombre": "DICP",
+   "nombre": "Discount $ Ley Arg. 2033",
    "tipo": "CER",
    "n_flujos": 15
   },
   {
    "t": "DIP0",
    "http": 200,
-   "nombre": "DIP0",
+   "nombre": "Discount $ Ley Arg. Canje 2010",
    "tipo": "CER",
    "n_flujos": 15
   },
   {
    "t": "M10Y7",
    "http": 200,
-   "nombre": "M10Y7",
-   "texto_flujo": "s Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono M10Y7 M10Y7 LETRA DEL 104,00 +1,41% 24/12 17:58 Anterior 102,55 Apertura 104,50 Máximo 104,50 Mínimo 104,00 Vol. nominal 26.590.724 Vol. efectivo 27.778.808,00 Vol. promedio 33.438.218.663,00 Volumen % 0,08% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos Vencimiento 10/05/2027 Próximo pago 10/05/2027 Valor residual 100,00% Pagos futuros cada 100 nominales, en pesos. Fecha Interés Amort. Total Saldo 10/05/2027 13,37 100,00 113,37 0,00 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad BH!! 17/12/2026 · 16:44 Muchas gracias por aclarar! Estaba sacando cuentas que si bancos estan a punto de seguir siendo regulados abajo, ypf la estamos esperando al valor que usted dijo, todo me indicaba mas baja! Claramente me estoy equivocando en mi interpretación! Y me dejas mas tranquilo en pensar que puede haber un nuevo maximo... GRACIAS!!!! javi 17/12/2026 · 19:11 Estimado Sr y amigo BH los bcos no escaparan a la regulación mas abajo como y cuando sera no lo se , si en el corto antes de la elecciones y no me achico en responder en el caso de YPFTROLERA si tend",
+   "nombre": "LETRA DEL",
+   "texto_flujo": "entas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono M10Y7 M10Y7 LETRA DEL 102,70 -1,25% 28/12 18:45 Anterior 104,00 Apertura 103,20 Máximo 103,20 Mínimo 102,66 Vol. nominal 33.359.746.823 Vol. efectivo 34.268.045.989,00 Vol. promedio 33.434.088.566,16 Volumen % 99,78% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos Vencimiento 10/05/2027 Próximo pago 10/05/2027 Valor residual 100,00% Pagos futuros cada 100 nominales, en pesos. Fecha Interés Amort. Total Saldo 10/05/2027 13,31 100,00 113,31 0,00 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad javi 18/12/2026 · 11:46 Antes que nada vio lo del ceo Sr Marín ? siga de cerca YPFTROLERA que están buscando como regular Mas abajo alguna se van a mandar, en la mesa del Sr Mercado se comenta , parece que los interesados no quieren pagar estos precios antes de un rebotín Pero que buena interpretación , solo una cosa el rebote que de no es el segundo rebote mas importante sera para meter agujazo eso si no mete primero la regulación abajo , ahora le paso la escala y el grafico del Sr Merval quiere que le muestre algo ? menos mal que lo compartí antes Mire el Factor le",
    "tipo": "TAMAR",
    "n_flujos": 1
   },
   {
    "t": "M30A7",
    "http": 200,
-   "nombre": "M30A7",
-   "texto_flujo": "s Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono M30A7 M30A7 LETRA DEL 103,39 +0,09% 24/12 17:58 Anterior 103,30 Apertura 103,60 Máximo 104,00 Mínimo 103,00 Vol. nominal 27.165.446 Vol. efectivo 28.010.969,00 Vol. promedio 14.020.769.143,52 Volumen % 0,19% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos Vencimiento 30/04/2027 Próximo pago 30/04/2027 Valor residual 100,00% Pagos futuros cada 100 nominales, en pesos. Fecha Interés Amort. Total Saldo 30/04/2027 11,92 100,00 111,92 0,00 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad BH!! 17/12/2026 · 16:44 Muchas gracias por aclarar! Estaba sacando cuentas que si bancos estan a punto de seguir siendo regulados abajo, ypf la estamos esperando al valor que usted dijo, todo me indicaba mas baja! Claramente me estoy equivocando en mi interpretación! Y me dejas mas tranquilo en pensar que puede haber un nuevo maximo... GRACIAS!!!! javi 17/12/2026 · 19:11 Estimado Sr y amigo BH los bcos no escaparan a la regulación mas abajo como y cuando sera no lo se , si en el corto antes de la elecciones y no me achico en responder en el caso de YPFTROLERA si tend",
+   "nombre": "LETRA DEL",
+   "texto_flujo": "ntas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono M30A7 M30A7 LETRA DEL 103,35 -0,04% 28/12 18:45 Anterior 103,39 Apertura 103,07 Máximo 104,10 Mínimo 103,07 Vol. nominal 16.527.578.601 Vol. efectivo 17.085.913.453,00 Vol. promedio 14.509.816.515,89 Volumen % 113,91% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos Vencimiento 30/04/2027 Próximo pago 30/04/2027 Valor residual 100,00% Pagos futuros cada 100 nominales, en pesos. Fecha Interés Amort. Total Saldo 30/04/2027 11,86 100,00 111,86 0,00 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad javi 18/12/2026 · 11:46 Antes que nada vio lo del ceo Sr Marín ? siga de cerca YPFTROLERA que están buscando como regular Mas abajo alguna se van a mandar, en la mesa del Sr Mercado se comenta , parece que los interesados no quieren pagar estos precios antes de un rebotín Pero que buena interpretación , solo una cosa el rebote que de no es el segundo rebote mas importante sera para meter agujazo eso si no mete primero la regulación abajo , ahora le paso la escala y el grafico del Sr Merval quiere que le muestre algo ? menos mal que lo compartí antes Mire el Factor le",
    "tipo": "TAMAR",
    "n_flujos": 1
   },
   {
    "t": "PAP0",
    "http": 200,
-   "nombre": "Par $ Ley Arg. Canje 2010",
+   "nombre": "PAP0",
    "tipo": "CER",
    "n_flujos": 25
   },
@@ -160,8 +150,8 @@
   {
    "t": "TMF27",
    "http": 200,
-   "nombre": "Bonos del",
-   "texto_flujo": "s Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TMF27 TMF27 Bonos del 131,60 -0,33% 24/12 17:58 Anterior 132,04 Apertura 132,50 Máximo 132,50 Mínimo 130,60 Vol. nominal 38.853.631 Vol. efectivo 51.064.382,00 Vol. promedio 15.402.719.795,81 Volumen % 0,25% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 31,91% Duration mod. 0,12 Vencimiento 26/02/2027 Próximo pago 26/02/2027 Valor residual 100,00% Pagos futuros cada 100 nominales. Fecha Interés Amort. Total Saldo 26/02/2027 37,73 100,00 137,73 0,00 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad BH!! 17/12/2026 · 16:44 Muchas gracias por aclarar! Estaba sacando cuentas que si bancos estan a punto de seguir siendo regulados abajo, ypf la estamos esperando al valor que usted dijo, todo me indicaba mas baja! Claramente me estoy equivocando en mi interpretación! Y me dejas mas tranquilo en pensar que puede haber un nuevo maximo... GRACIAS!!!! javi 17/12/2026 · 19:11 Estimado Sr y amigo BH los bcos no escaparan a la regulación mas abajo como y cuando sera no lo se , si en el corto antes de la elecciones y no me achico en responder en el caso d",
+   "nombre": "TMF27",
+   "texto_flujo": "mientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TMF27 TMF27 Bonos del 132,03 +0,33% 28/12 18:45 Anterior 131,60 Apertura 132,50 Máximo 132,90 Mínimo 131,80 Vol. nominal 7.531.068.940 Vol. efectivo 9.942.449.332,00 Vol. promedio 14.144.454.152,89 Volumen % 53,24% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 25,35% Duration mod. 0,13 Vencimiento 26/02/2027 Próximo pago 26/02/2027 Valor residual 100,00% Pagos futuros cada 100 nominales. Fecha Interés Amort. Total Saldo 26/02/2027 37,72 100,00 137,72 0,00 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad javi 18/12/2026 · 11:46 Antes que nada vio lo del ceo Sr Marín ? siga de cerca YPFTROLERA que están buscando como regular Mas abajo alguna se van a mandar, en la mesa del Sr Mercado se comenta , parece que los interesados no quieren pagar estos precios antes de un rebotín Pero que buena interpretación , solo una cosa el rebote que de no es el segundo rebote mas importante sera para meter agujazo eso si no mete primero la regulación abajo , ahora le paso la escala y el grafico del Sr Merval quiere que le muestre algo ? menos mal que lo compartí ant",
    "tipo": "TAMAR",
    "n_flujos": 1
   },
@@ -169,15 +159,15 @@
    "t": "TMF28",
    "http": 200,
    "nombre": "BONO DEL TESORO",
-   "texto_flujo": "erramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TMF28 TMF28 BONO DEL TESORO 118,10 -0,76% 24/12 17:58 Anterior 119,00 Apertura 118,50 Máximo 118,50 Mínimo 118,10 Vol. nominal 2.785.425 Vol. efectivo 3.290.183,00 Vol. promedio 1.538.552.858,40 Volumen % 0,18% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 41,41% Duration mod. 0,82 Vencimiento 25/02/2028 Próximo pago 25/02/2028 Valor residual 100,00% Pagos futuros cada 100 nominales. Fecha Interés Amort. Total Saldo 25/02/2028 75,60 100,00 175,60 0,00 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad BH!! 17/12/2026 · 16:44 Muchas gracias por aclarar! Estaba sacando cuentas que si bancos estan a punto de seguir siendo regulados abajo, ypf la estamos esperando al valor que usted dijo, todo me indicaba mas baja! Claramente me estoy equivocando en mi interpretación! Y me dejas mas tranquilo en pensar que puede haber un nuevo maximo... GRACIAS!!!! javi 17/12/2026 · 19:11 Estimado Sr y amigo BH los bcos no escaparan a la regulación mas abajo como y cuando sera no lo se , si en el corto antes de la elecciones y no me achico en responder en el caso d",
+   "texto_flujo": "amientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TMF28 TMF28 BONO DEL TESORO 118,10 -% 28/12 18:45 Anterior 118,10 Apertura 118,05 Máximo 119,48 Mínimo 117,35 Vol. nominal 844.656.247 Vol. efectivo 1.005.142.190,00 Vol. promedio 1.723.110.489,39 Volumen % 49,02% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 40,27% Duration mod. 0,83 Vencimiento 25/02/2028 Próximo pago 25/02/2028 Valor residual 100,00% Pagos futuros cada 100 nominales. Fecha Interés Amort. Total Saldo 25/02/2028 75,25 100,00 175,25 0,00 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad javi 18/12/2026 · 11:46 Antes que nada vio lo del ceo Sr Marín ? siga de cerca YPFTROLERA que están buscando como regular Mas abajo alguna se van a mandar, en la mesa del Sr Mercado se comenta , parece que los interesados no quieren pagar estos precios antes de un rebotín Pero que buena interpretación , solo una cosa el rebote que de no es el segundo rebote mas importante sera para meter agujazo eso si no mete primero la regulación abajo , ahora le paso la escala y el grafico del Sr Merval quiere que le muestre algo ? menos mal que lo compartí ant",
    "tipo": "TAMAR",
    "n_flujos": 1
   },
   {
    "t": "TMG27",
    "http": 200,
-   "nombre": "TMG27",
-   "texto_flujo": "s Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TMG27 TMG27 BONAR 2027 $ 126,15 +0,12% 24/12 17:58 Anterior 126,00 Apertura 127,00 Máximo 127,00 Mínimo 125,95 Vol. nominal 5.126.795 Vol. efectivo 6.466.175,00 Vol. promedio 4.210.193.757,29 Volumen % 0,12% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 32,89% Duration mod. 0,51 Vencimiento 31/08/2027 Próximo pago 31/08/2027 Valor residual 100,00% Pagos futuros cada 100 nominales. Fecha Interés Amort. Total Saldo 31/08/2027 52,57 100,00 152,57 0,00 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad BH!! 17/12/2026 · 16:44 Muchas gracias por aclarar! Estaba sacando cuentas que si bancos estan a punto de seguir siendo regulados abajo, ypf la estamos esperando al valor que usted dijo, todo me indicaba mas baja! Claramente me estoy equivocando en mi interpretación! Y me dejas mas tranquilo en pensar que puede haber un nuevo maximo... GRACIAS!!!! javi 17/12/2026 · 19:11 Estimado Sr y amigo BH los bcos no escaparan a la regulación mas abajo como y cuando sera no lo se , si en el corto antes de la elecciones y no me achico en responder en el caso d",
+   "nombre": "BONAR 2027 $",
+   "texto_flujo": "entas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TMG27 TMG27 BONAR 2027 $ 126,00 -0,12% 28/12 18:45 Anterior 126,15 Apertura 126,55 Máximo 126,80 Mínimo 126,00 Vol. nominal 2.139.632.034 Vol. efectivo 2.703.113.731,00 Vol. promedio 4.461.381.402,68 Volumen % 47,96% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 32,90% Duration mod. 0,51 Vencimiento 31/08/2027 Próximo pago 31/08/2027 Valor residual 100,00% Pagos futuros cada 100 nominales. Fecha Interés Amort. Total Saldo 31/08/2027 52,40 100,00 152,40 0,00 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad javi 18/12/2026 · 11:46 Antes que nada vio lo del ceo Sr Marín ? siga de cerca YPFTROLERA que están buscando como regular Mas abajo alguna se van a mandar, en la mesa del Sr Mercado se comenta , parece que los interesados no quieren pagar estos precios antes de un rebotín Pero que buena interpretación , solo una cosa el rebote que de no es el segundo rebote mas importante sera para meter agujazo eso si no mete primero la regulación abajo , ahora le paso la escala y el grafico del Sr Merval quiere que le muestre algo ? menos mal que lo compartí ant",
    "tipo": "TAMAR",
    "n_flujos": 1
   },
@@ -185,33 +175,25 @@
    "t": "TMG28",
    "http": 200,
    "nombre": "TMG28",
-   "texto_flujo": " TMG28 $112,60 (+0,27%) | Cotizaciones | Rava Bursátil $refs.searchInput && $refs.searchInput.focus())\"> Abrí tu cuenta Clientes Abrí tu cuenta Clientes Escribinos por WhatsApp Nuestros servicios ¿Qué ofrecemos? Aranceles Cotizaciones Acciones argentinas ADRs argentinos Dólares Cedears ETFs Bonos Letras Opciones Futuros Mercados globales Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres TMG28 TMG28 112,60 +0,27% 24/12 17:58 Anterior 112,30 Apertura 113,65 Máximo 113,70 Mínimo 111,50 Vol. nominal 26.138.116 Vol. efectivo 29.319.441,00 Vol. promedio 14.980.033.200,67 Volumen % 0,17% Histórico 10 días 1 mes 1 año Año hasta hoy Máximo Histórico completo Comunidad Rava Ir a la Comunidad BH!! 17/12/2026 · 16:44 Muchas gracias por aclarar! Estaba sacando cuentas que si bancos estan a punto de seguir siendo",
+   "texto_flujo": " TMG28 $112,10 (-0,44%) | Cotizaciones | Rava Bursátil $refs.searchInput && $refs.searchInput.focus())\"> Abrí tu cuenta Clientes Abrí tu cuenta Clientes Escribinos por WhatsApp Nuestros servicios ¿Qué ofrecemos? Aranceles Cotizaciones Acciones argentinas ADRs argentinos Dólares Cedears ETFs Bonos Letras Opciones Futuros Mercados globales Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres TMG28 TMG28 112,10 -0,44% 28/12 18:45 Anterior 112,60 Apertura 113,90 Máximo 113,90 Mínimo 112,10 Vol. nominal 764.083.811 Vol. efectivo 860.656.668,00 Vol. promedio 14.866.504.393,32 Volumen % 5,14% Histórico 10 días 1 mes 1 año Año hasta hoy Máximo Histórico completo Comunidad Rava Ir a la Comunidad javi 18/12/2026 · 11:46 Antes que nada vio lo del ceo Sr Marín ? siga de cerca YPFTROLERA que están buscando como reg",
    "tipo": "TAMAR",
    "n_flujos": 0
   },
   {
    "t": "TML27",
    "http": 200,
-   "nombre": "TML27",
-   "texto_flujo": "erramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TML27 TML27 Bono del Tesoro 116,90 +0,34% 24/12 17:58 Anterior 116,50 Apertura 116,95 Máximo 116,95 Mínimo 116,85 Vol. nominal 1.468.736 Vol. efectivo 1.716.623,00 Vol. promedio 7.446.024.480,71 Volumen % 0,02% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 31,92% Duration mod. 0,44 Vencimiento 30/07/2027 Próximo pago 30/07/2027 Valor residual 100,00% Pagos futuros cada 100 nominales. Fecha Interés Amort. Total Saldo 30/07/2027 37,49 100,00 137,49 0,00 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad BH!! 17/12/2026 · 16:44 Muchas gracias por aclarar! Estaba sacando cuentas que si bancos estan a punto de seguir siendo regulados abajo, ypf la estamos esperando al valor que usted dijo, todo me indicaba mas baja! Claramente me estoy equivocando en mi interpretación! Y me dejas mas tranquilo en pensar que puede haber un nuevo maximo... GRACIAS!!!! javi 17/12/2026 · 19:11 Estimado Sr y amigo BH los bcos no escaparan a la regulación mas abajo como y cuando sera no lo se , si en el corto antes de la elecciones y no me achico en responder en el caso d",
+   "nombre": "Bono del Tesoro",
+   "texto_flujo": "Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TML27 TML27 Bono del Tesoro 116,60 -0,26% 28/12 18:45 Anterior 116,90 Apertura 116,10 Máximo 116,80 Mínimo 116,10 Vol. nominal 10.217.968.582 Vol. efectivo 11.920.543.350,00 Vol. promedio 8.188.746.305,00 Volumen % 124,78% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 32,60% Duration mod. 0,44 Vencimiento 30/07/2027 Próximo pago 30/07/2027 Valor residual 100,00% Pagos futuros cada 100 nominales. Fecha Interés Amort. Total Saldo 30/07/2027 37,35 100,00 137,35 0,00 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad javi 18/12/2026 · 11:46 Antes que nada vio lo del ceo Sr Marín ? siga de cerca YPFTROLERA que están buscando como regular Mas abajo alguna se van a mandar, en la mesa del Sr Mercado se comenta , parece que los interesados no quieren pagar estos precios antes de un rebotín Pero que buena interpretación , solo una cosa el rebote que de no es el segundo rebote mas importante sera para meter agujazo eso si no mete primero la regulación abajo , ahora le paso la escala y el grafico del Sr Merval quiere que le muestre algo ? menos mal que lo compartí ant",
    "tipo": "TAMAR",
    "n_flujos": 1
   },
   {
    "t": "TMVE8",
    "http": 200,
-   "nombre": "TMVE8",
-   "texto_flujo": "isis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TMVE8 TMVE8 Bono DUAL 2028 $ u$s-linked/Tamar+0% 153.250,00 +0,24% 24/12 17:58 Anterior 152.880,00 Apertura 153.480,00 Máximo 153.480,00 Mínimo 152.210,00 Vol. nominal 78.608 Vol. efectivo 120.255.592,00 Vol. promedio 18.784.991,29 Volumen % 0,42% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 5,74% Duration mod. 1,07 Vencimiento 31/01/2028 Próximo pago 31/01/2028 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 25/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 31/01/2028 0,00 162.992,77 162.992,77 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad dewis2024 21/12/2026 · 17:15 che, y el bobina que hacía el minuto a minuto con el RP, el retard de las explosiones y el otro sin luces del helicóptero... DÓNDE ESTÁN ????? ElCont@dor 21/12/2026 · 18:54 Los ADRs treparon hasta 4%, mientras el riesgo país perforó los 800 puntos y tocó nuevo mínimo desde octubre + Agregar ámbito en Google Los títulos soberanos argentinos volvieron a subir tras la confirmación de la ejecución de parte del swap con China y dieron c",
+   "nombre": "Bono DUAL 2028 $ u$s-linked/Tamar+0%",
+   "texto_flujo": " bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TMVE8 TMVE8 Bono DUAL 2028 $ u$s-linked/Tamar+0% 152.800,00 -0,29% 28/12 18:45 Anterior 153.250,00 Apertura 153.490,00 Máximo 153.490,00 Mínimo 152.500,00 Vol. nominal 9.753.824 Vol. efectivo 14.914.622.275,00 Vol. promedio 15.744.364,95 Volumen % 61,95% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 6,09% Duration mod. 1,06 Vencimiento 31/01/2028 Próximo pago 31/01/2028 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 28/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 31/01/2028 0,00 162.999,60 162.999,60 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad dewis2024 21/12/2026 · 17:15 che, y el bobina que hacía el minuto a minuto con el RP, el retard de las explosiones y el otro sin luces del helicóptero... DÓNDE ESTÁN ????? ElCont@dor 21/12/2026 · 18:54 Los ADRs treparon hasta 4%, mientras el riesgo país perforó los 800 puntos y tocó nuevo mínimo desde octubre + Agregar ámbito en Google Los títulos soberanos argentinos volvieron a subir tras la confirmación de la ejecución de parte del swap con China y dieron c",
    "tipo": "DUAL",
    "n_flujos": 1
-  },
-  {
-   "t": "TTD26",
-   "http": 200,
-   "nombre": "TTD26",
-   "texto_flujo": " TTD26 BONTE $ Dual | Cotizaciones | Rava Bursátil $refs.searchInput && $refs.searchInput.focus())\"> Abrí tu cuenta Clientes Abrí tu cuenta Clientes Escribinos por WhatsApp Nuestros servicios ¿Qué ofrecemos? Aranceles Cotizaciones Acciones argentinas ADRs argentinos Dólares Cedears ETFs Bonos Letras Opciones Futuros Mercados globales Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TTD26 TTD26 BONTE $ Dual Histórico Gráficos avanzados en Rava Mercado Cuadro técnico Precio - % Día -% % Mes -% % Año -% P/E - Beta 0 SST 41 Media móvil Distancia Valor MM 21 -100,00% 179,92 MM 42 -100,00% 178,30 MM 200 -100,00% 163,66 Medias 21/42 Compra Días desde corte 434 Precio último corte 109,95 Var. desde corte 64,32% Próximo corte Proyección — Valor - Variación - MACD Venta Días desde corte 10 Precio último",
-   "tipo": "DUAL",
-   "n_flujos": 0
   },
   {
    "t": "TX28",
@@ -223,23 +205,23 @@
   {
    "t": "TX31",
    "http": 200,
-   "nombre": "TX31",
+   "nombre": "BONCER 2031 $",
    "tipo": "CER",
    "n_flujos": 10
   },
   {
    "t": "TXMD8",
    "http": 200,
-   "nombre": "TXMD8",
-   "texto_flujo": "es Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TXMD8 TXMD8 Bono DUAL 2028 99,10 +0,10% 24/12 17:58 Anterior 99,00 Apertura 99,37 Máximo 99,38 Mínimo 98,01 Vol. nominal 17.702.493 Vol. efectivo 17.481.688,00 Vol. promedio 9.969.210.674,76 Volumen % 0,18% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 42,59% Duration mod. 1,38 Vencimiento 15/12/2028 Próximo pago 15/12/2028 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 25/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 15/12/2028 0,00 113,69 113,69 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad BH!! 17/12/2026 · 16:44 Muchas gracias por aclarar! Estaba sacando cuentas que si bancos estan a punto de seguir siendo regulados abajo, ypf la estamos esperando al valor que usted dijo, todo me indicaba mas baja! Claramente me estoy equivocando en mi interpretación! Y me dejas mas tranquilo en pensar que puede haber un nuevo maximo... GRACIAS!!!! javi 17/12/2026 · 19:11 Estimado Sr y amigo BH los bcos no escaparan a la regulación mas abajo como y cuando sera no lo s",
+   "nombre": "Bono DUAL 2028",
+   "texto_flujo": "amientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TXMD8 TXMD8 Bono DUAL 2028 98,85 -0,25% 28/12 18:45 Anterior 99,10 Apertura 99,48 Máximo 99,48 Mínimo 98,56 Vol. nominal 3.396.882.922 Vol. efectivo 3.359.852.126,00 Vol. promedio 9.949.881.211,47 Volumen % 34,14% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 42,71% Duration mod. 1,38 Vencimiento 15/12/2028 Próximo pago 15/12/2028 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 28/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 15/12/2028 0,00 113,77 113,77 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad javi 18/12/2026 · 11:46 Antes que nada vio lo del ceo Sr Marín ? siga de cerca YPFTROLERA que están buscando como regular Mas abajo alguna se van a mandar, en la mesa del Sr Mercado se comenta , parece que los interesados no quieren pagar estos precios antes de un rebotín Pero que buena interpretación , solo una cosa el rebote que de no es el segundo rebote mas importante sera para meter agujazo eso si no mete primero la regulación abajo , ahora le paso la escala y e",
    "tipo": "DUAL",
    "n_flujos": 1
   },
   {
    "t": "TXMD9",
    "http": 200,
-   "nombre": "TXMD9",
-   "texto_flujo": "s Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TXMD9 TXMD9 Bono DUAL 2029 93,50 +0,70% 24/12 17:58 Anterior 92,85 Apertura 93,25 Máximo 93,50 Mínimo 92,56 Vol. nominal 46.841.152 Vol. efectivo 43.703.337,00 Vol. promedio 16.130.378.518,67 Volumen % 0,29% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 41,70% Duration mod. 2,09 Vencimiento 14/12/2029 Próximo pago 14/12/2029 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 25/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 14/12/2029 0,00 113,69 113,69 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad BH!! 17/12/2026 · 16:44 Muchas gracias por aclarar! Estaba sacando cuentas que si bancos estan a punto de seguir siendo regulados abajo, ypf la estamos esperando al valor que usted dijo, todo me indicaba mas baja! Claramente me estoy equivocando en mi interpretación! Y me dejas mas tranquilo en pensar que puede haber un nuevo maximo... GRACIAS!!!! javi 17/12/2026 · 19:11 Estimado Sr y amigo BH los bcos no escaparan a la regulación mas abajo como y cuando sera no lo s",
+   "nombre": "Bono DUAL 2029",
+   "texto_flujo": "amientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TXMD9 TXMD9 Bono DUAL 2029 92,55 -1,02% 28/12 18:45 Anterior 93,50 Apertura 93,71 Máximo 93,71 Mínimo 92,46 Vol. nominal 1.301.305.012 Vol. efectivo 1.210.155.493,00 Vol. promedio 13.307.580.148,16 Volumen % 9,78% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 41,98% Duration mod. 2,09 Vencimiento 14/12/2029 Próximo pago 14/12/2029 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 28/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 14/12/2029 0,00 113,77 113,77 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad javi 18/12/2026 · 11:46 Antes que nada vio lo del ceo Sr Marín ? siga de cerca YPFTROLERA que están buscando como regular Mas abajo alguna se van a mandar, en la mesa del Sr Mercado se comenta , parece que los interesados no quieren pagar estos precios antes de un rebotín Pero que buena interpretación , solo una cosa el rebote que de no es el segundo rebote mas importante sera para meter agujazo eso si no mete primero la regulación abajo , ahora le paso la escala y e",
    "tipo": "DUAL",
    "n_flujos": 1
   },
@@ -247,39 +229,39 @@
    "t": "TXMJ0",
    "http": 200,
    "nombre": "Bono DUAL 2030",
-   "texto_flujo": "les Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TXMJ0 TXMJ0 Bono DUAL 2030 90,28 -0,24% 24/12 17:58 Anterior 90,50 Apertura 91,35 Máximo 91,35 Mínimo 90,20 Vol. nominal 1.817.824 Vol. efectivo 1.640.864,00 Vol. promedio 12.305.601.717,29 Volumen % 0,01% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 41,60% Duration mod. 2,47 Vencimiento 28/06/2030 Próximo pago 28/06/2030 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 25/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 28/06/2030 0,00 113,69 113,69 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad BH!! 17/12/2026 · 16:44 Muchas gracias por aclarar! Estaba sacando cuentas que si bancos estan a punto de seguir siendo regulados abajo, ypf la estamos esperando al valor que usted dijo, todo me indicaba mas baja! Claramente me estoy equivocando en mi interpretación! Y me dejas mas tranquilo en pensar que puede haber un nuevo maximo... GRACIAS!!!! javi 17/12/2026 · 19:11 Estimado Sr y amigo BH los bcos no escaparan a la regulación mas abajo como y cuando sera no lo s",
+   "texto_flujo": "Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TXMJ0 TXMJ0 Bono DUAL 2030 90,05 -0,25% 28/12 18:45 Anterior 90,28 Apertura 90,07 Máximo 90,40 Mínimo 89,86 Vol. nominal 247.298.446 Vol. efectivo 222.789.536,00 Vol. promedio 11.144.100.955,74 Volumen % 2,22% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 41,67% Duration mod. 2,47 Vencimiento 28/06/2030 Próximo pago 28/06/2030 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 28/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 28/06/2030 0,00 113,77 113,77 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad javi 18/12/2026 · 11:46 Antes que nada vio lo del ceo Sr Marín ? siga de cerca YPFTROLERA que están buscando como regular Mas abajo alguna se van a mandar, en la mesa del Sr Mercado se comenta , parece que los interesados no quieren pagar estos precios antes de un rebotín Pero que buena interpretación , solo una cosa el rebote que de no es el segundo rebote mas importante sera para meter agujazo eso si no mete primero la regulación abajo , ahora le paso la escala y e",
    "tipo": "DUAL",
    "n_flujos": 1
   },
   {
    "t": "TXMJ8",
    "http": 200,
-   "nombre": "TXMJ8",
-   "texto_flujo": "ramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TXMJ8 TXMJ8 BONO DEL TESORO 107,50 +0,51% 24/12 17:58 Anterior 106,95 Apertura 107,45 Máximo 107,50 Mínimo 106,30 Vol. nominal 16.813.775 Vol. efectivo 18.024.227,00 Vol. promedio 4.984.156.336,10 Volumen % 0,34% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 40,72% Duration mod. 1,07 Vencimiento 30/06/2028 Próximo pago 30/06/2028 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 25/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 30/06/2028 0,00 116,95 116,95 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad BH!! 17/12/2026 · 16:44 Muchas gracias por aclarar! Estaba sacando cuentas que si bancos estan a punto de seguir siendo regulados abajo, ypf la estamos esperando al valor que usted dijo, todo me indicaba mas baja! Claramente me estoy equivocando en mi interpretación! Y me dejas mas tranquilo en pensar que puede haber un nuevo maximo... GRACIAS!!!! javi 17/12/2026 · 19:11 Estimado Sr y amigo BH los bcos no escaparan a la regulación mas abajo como y cuando sera no lo s",
+   "nombre": "BONO DEL TESORO",
+   "texto_flujo": "as Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TXMJ8 TXMJ8 BONO DEL TESORO 107,05 -0,42% 28/12 18:45 Anterior 107,50 Apertura 106,50 Máximo 107,50 Mínimo 106,50 Vol. nominal 1.725.821.215 Vol. efectivo 1.846.908.478,00 Vol. promedio 5.249.697.110,89 Volumen % 32,87% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 40,87% Duration mod. 1,07 Vencimiento 30/06/2028 Próximo pago 30/06/2028 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 28/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 30/06/2028 0,00 117,04 117,04 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad javi 18/12/2026 · 11:46 Antes que nada vio lo del ceo Sr Marín ? siga de cerca YPFTROLERA que están buscando como regular Mas abajo alguna se van a mandar, en la mesa del Sr Mercado se comenta , parece que los interesados no quieren pagar estos precios antes de un rebotín Pero que buena interpretación , solo una cosa el rebote que de no es el segundo rebote mas importante sera para meter agujazo eso si no mete primero la regulación abajo , ahora le paso la escala y e",
    "tipo": "DUAL",
    "n_flujos": 1
   },
   {
    "t": "TXMJ9",
    "http": 200,
-   "nombre": "TXMJ9",
-   "texto_flujo": "s Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TXMJ9 TXMJ9 Bono DUAL 2029 98,55 +0,46% 24/12 17:58 Anterior 98,10 Apertura 98,52 Máximo 98,60 Mínimo 97,13 Vol. nominal 50.161.376 Vol. efectivo 49.323.428,00 Vol. promedio 15.914.416.796,71 Volumen % 0,32% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 37,09% Duration mod. 1,82 Vencimiento 29/06/2029 Próximo pago 29/06/2029 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 25/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 29/06/2029 0,00 118,79 118,79 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad BH!! 17/12/2026 · 16:44 Muchas gracias por aclarar! Estaba sacando cuentas que si bancos estan a punto de seguir siendo regulados abajo, ypf la estamos esperando al valor que usted dijo, todo me indicaba mas baja! Claramente me estoy equivocando en mi interpretación! Y me dejas mas tranquilo en pensar que puede haber un nuevo maximo... GRACIAS!!!! javi 17/12/2026 · 19:11 Estimado Sr y amigo BH los bcos no escaparan a la regulación mas abajo como y cuando sera no lo s",
+   "nombre": "Bono DUAL 2029",
+   "texto_flujo": "Herramientas Balances de empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TXMJ9 TXMJ9 Bono DUAL 2029 97,98 -0,58% 28/12 18:45 Anterior 98,55 Apertura 98,80 Máximo 98,80 Mínimo 97,50 Vol. nominal 793.198.740 Vol. efectivo 777.742.801,00 Vol. promedio 14.713.201.237,26 Volumen % 5,39% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 37,42% Duration mod. 1,82 Vencimiento 29/06/2029 Próximo pago 29/06/2029 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 28/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 29/06/2029 0,00 118,88 118,88 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad javi 18/12/2026 · 11:46 Antes que nada vio lo del ceo Sr Marín ? siga de cerca YPFTROLERA que están buscando como regular Mas abajo alguna se van a mandar, en la mesa del Sr Mercado se comenta , parece que los interesados no quieren pagar estos precios antes de un rebotín Pero que buena interpretación , solo una cosa el rebote que de no es el segundo rebote mas importante sera para meter agujazo eso si no mete primero la regulación abajo , ahora le paso la escala y e",
    "tipo": "DUAL",
    "n_flujos": 1
   },
   {
    "t": "TZV27",
    "http": 200,
-   "nombre": "TZV27",
-   "texto_flujo": "s de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TZV27 TZV27 Bono del Tesoro Nacional 2027 u$s-linked 0% 160.490,00 +0,29% 24/12 17:58 Anterior 160.030,00 Apertura 161.100,00 Máximo 161.100,00 Mínimo 159.500,00 Vol. nominal 17.885 Vol. efectivo 28.755.260,00 Vol. promedio 324.743,52 Volumen % 5,51% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 4,09% Duration mod. 0,48 Vencimiento 30/06/2027 Próximo pago 30/06/2027 Valor residual 100,00% Pagos futuros cada 100 nominales, en pesos. Fecha Interés Amort. Total Saldo 30/06/2027 0,00 100,00 100,00 0,00 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad dewis2024 21/12/2026 · 17:15 che, y el bobina que hacía el minuto a minuto con el RP, el retard de las explosiones y el otro sin luces del helicóptero... DÓNDE ESTÁN ????? ElCont@dor 21/12/2026 · 18:54 Los ADRs treparon hasta 4%, mientras el riesgo país perforó los 800 puntos y tocó nuevo mínimo desde octubre + Agregar ámbito en Google Los títulos soberanos argentinos volvieron a subir tras la confirmación de la ejecución de parte del swap con China y dieron continuidad al repunte iniciado tras la reunión entre Caputo y Bessent. Del pesimi",
+   "nombre": "Bono del Tesoro Nacional 2027 u$s-linked 0%",
+   "texto_flujo": " bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TZV27 TZV27 Bono del Tesoro Nacional 2027 u$s-linked 0% 160.000,00 -0,31% 28/12 18:45 Anterior 160.490,00 Apertura 161.070,00 Máximo 161.070,00 Mínimo 159.200,00 Vol. nominal 495.332 Vol. efectivo 789.164.764,00 Vol. promedio 305.277,42 Volumen % 162,26% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 4,56% Duration mod. 0,48 Vencimiento 30/06/2027 Próximo pago 30/06/2027 Valor residual 100,00% Pagos futuros cada 100 nominales, en pesos. Fecha Interés Amort. Total Saldo 30/06/2027 0,00 100,00 100,00 0,00 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad dewis2024 21/12/2026 · 17:15 che, y el bobina que hacía el minuto a minuto con el RP, el retard de las explosiones y el otro sin luces del helicóptero... DÓNDE ESTÁN ????? ElCont@dor 21/12/2026 · 18:54 Los ADRs treparon hasta 4%, mientras el riesgo país perforó los 800 puntos y tocó nuevo mínimo desde octubre + Agregar ámbito en Google Los títulos soberanos argentinos volvieron a subir tras la confirmación de la ejecución de parte del swap con China y dieron continuidad al repunte iniciado tras la reunión entre Caputo y Bessent. Del pesimi",
    "tipo": "DL",
    "n_flujos": 1
   },
   {
    "t": "TZV28",
    "http": 200,
-   "nombre": "TZV28",
-   "texto_flujo": "de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TZV28 TZV28 Bono del Tesoro Nacional 2028 u$s-linked 0% 135.400,00 +0,89% 24/12 17:58 Anterior 134.200,00 Apertura 135.990,00 Máximo 135.990,00 Mínimo 134.000,00 Vol. nominal 11.885 Vol. efectivo 15.969.342,00 Vol. promedio 1.143.083,86 Volumen % 1,04% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 14,01% Duration mod. 1,32 Vencimiento 30/06/2028 Próximo pago 30/06/2028 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 25/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 30/06/2028 0,00 162.992,77 162.992,77 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad dewis2024 21/12/2026 · 17:15 che, y el bobina que hacía el minuto a minuto con el RP, el retard de las explosiones y el otro sin luces del helicóptero... DÓNDE ESTÁN ????? ElCont@dor 21/12/2026 · 18:54 Los ADRs treparon hasta 4%, mientras el riesgo país perforó los 800 puntos y tocó nuevo mínimo desde octubre + Agregar ámbito en Google Los títulos soberanos argentinos volvieron a subir tras la confirmación de la ejecución de parte del swap con China y dieron ",
+   "nombre": "Bono del Tesoro Nacional 2028 u$s-linked 0%",
+   "texto_flujo": "bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TZV28 TZV28 Bono del Tesoro Nacional 2028 u$s-linked 0% 134.700,00 -0,52% 28/12 18:45 Anterior 135.400,00 Apertura 135.400,00 Máximo 135.900,00 Mínimo 134.380,00 Vol. nominal 226.186 Vol. efectivo 304.808.405,00 Vol. promedio 1.114.390,95 Volumen % 20,30% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 14,01% Duration mod. 1,32 Vencimiento 30/06/2028 Próximo pago 30/06/2028 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 28/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 30/06/2028 0,00 162.999,60 162.999,60 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad dewis2024 21/12/2026 · 17:15 che, y el bobina que hacía el minuto a minuto con el RP, el retard de las explosiones y el otro sin luces del helicóptero... DÓNDE ESTÁN ????? ElCont@dor 21/12/2026 · 18:54 Los ADRs treparon hasta 4%, mientras el riesgo país perforó los 800 puntos y tocó nuevo mínimo desde octubre + Agregar ámbito en Google Los títulos soberanos argentinos volvieron a subir tras la confirmación de la ejecución de parte del swap con China y dieron ",
    "tipo": "DL",
    "n_flujos": 1
   },
@@ -287,84 +269,84 @@
    "t": "TZVD8",
    "http": 200,
    "nombre": "TZVD8",
-   "texto_flujo": "e empresas Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TZVD8 TZVD8 Bono del tesoro 2028 u$s-linked 0% 125.400,00 +0,16% 24/12 17:58 Anterior 125.200,00 Apertura 125.400,00 Máximo 125.400,00 Mínimo 125.400,00 Vol. nominal 47 Vol. efectivo 58.938,00 Vol. promedio 1.361.430,05 Volumen % -% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 14,64% Duration mod. 1,71 Vencimiento 15/12/2028 Próximo pago 15/12/2028 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 25/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 15/12/2028 0,00 162.992,77 162.992,77 Flujo actualizado al 25/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad dewis2024 21/12/2026 · 17:15 che, y el bobina que hacía el minuto a minuto con el RP, el retard de las explosiones y el otro sin luces del helicóptero... DÓNDE ESTÁN ????? ElCont@dor 21/12/2026 · 18:54 Los ADRs treparon hasta 4%, mientras el riesgo país perforó los 800 puntos y tocó nuevo mínimo desde octubre + Agregar ámbito en Google Los títulos soberanos argentinos volvieron a subir tras la confirmación de la ejecución de parte del swap con China y dieron ",
+   "texto_flujo": "Análisis de bonos Indicadores Mapa del mercado Información relevante de empresas Comunidad Centro de ayuda Preguntas frecuentes Contacto Nosotros Trabajá con nosotros Aviso legal Código de conducta Política de privacidad 25 de Mayo 277 5 24 (C1002ABE) Ciudad Autónoma de Buenos Aires, Argentina Teléfono: +54 11 7700-1888 / +54 11 4343-9421 Horario: 10 a 18hs 1\"> Por favor ingresá al menos dos caracteres Bono TZVD8 TZVD8 Bono del tesoro 2028 u$s-linked 0% 125.990,00 +0,47% 28/12 18:45 Anterior 125.400,00 Apertura 127.000,00 Máximo 127.000,00 Mínimo 125.000,00 Vol. nominal 24.754 Vol. efectivo 30.964.102,00 Vol. promedio 1.398.183,58 Volumen % 1,77% Histórico Gráficos avanzados en Rava Mercado Flujo de fondos TIR 13,95% Duration mod. 1,72 Vencimiento 15/12/2028 Próximo pago 15/12/2028 Pagos futuros cada 100 nominales, en pesos ajustados por CER o tipo de cambio al 28/12/2026. No incluyen proyección de inflación ni de tipo de cambio. Fecha Interés Amort. Total 15/12/2028 0,00 162.999,60 162.999,60 Flujo actualizado al 28/12/2026. Información orientativa: verificá las condiciones de emisión. Comunidad Rava Ir a la Comunidad dewis2024 21/12/2026 · 17:15 che, y el bobina que hacía el minuto a minuto con el RP, el retard de las explosiones y el otro sin luces del helicóptero... DÓNDE ESTÁN ????? ElCont@dor 21/12/2026 · 18:54 Los ADRs treparon hasta 4%, mientras el riesgo país perforó los 800 puntos y tocó nuevo mínimo desde octubre + Agregar ámbito en Google Los títulos soberanos argentinos volvieron a subir tras la confirmación de la ejecución de parte del swap con China y dieron ",
    "tipo": "DL",
    "n_flujos": 1
   },
   {
    "t": "TZX27",
    "http": 200,
-   "nombre": "TZX27",
+   "nombre": "Boncer $ 2027",
    "tipo": "CER",
    "n_flujos": 1
   },
   {
    "t": "TZX28",
    "http": 200,
-   "nombre": "TZX28",
+   "nombre": "Boncer $ 2028",
    "tipo": "CER",
    "n_flujos": 1
   },
   {
    "t": "TZXA7",
    "http": 200,
-   "nombre": "TZXA7",
+   "nombre": "Bono del Tesoro",
    "tipo": "CER",
    "n_flujos": 1
   },
   {
    "t": "TZXD7",
    "http": 200,
-   "nombre": "TZXD7",
+   "nombre": "Bono del Tesoro",
    "tipo": "CER",
    "n_flujos": 1
   },
   {
    "t": "TZXD8",
    "http": 200,
-   "nombre": "TZXD8",
+   "nombre": "BONCER 2028 $",
    "tipo": "CER",
    "n_flujos": 1
   },
   {
    "t": "TZXM7",
    "http": 200,
-   "nombre": "TZXM7",
+   "nombre": "BONCER 2027 $",
    "tipo": "CER",
    "n_flujos": 1
   },
   {
    "t": "TZXM8",
    "http": 200,
-   "nombre": "BONCER 2028 $",
+   "nombre": "TZXM8",
    "tipo": "CER",
    "n_flujos": 1
   },
   {
    "t": "TZXM9",
    "http": 200,
-   "nombre": "TZXM9",
+   "nombre": "BONO DEL TESORO",
    "tipo": "CER",
    "n_flujos": 1
   },
   {
    "t": "TZXO7",
    "http": 200,
-   "nombre": "TZXO7",
+   "nombre": "BONCER 2027 $",
    "tipo": "CER",
    "n_flujos": 1
   },
   {
    "t": "TZXS7",
    "http": 200,
-   "nombre": "TZXS7",
+   "nombre": "BONCER 2027 $",
    "tipo": "CER",
    "n_flujos": 1
   },
   {
    "t": "TZXS8",
    "http": 200,
-   "nombre": "TZXS8",
+   "nombre": "BONCER 2028 $",
    "tipo": "CER",
    "n_flujos": 1
   },
@@ -378,7 +360,7 @@
   {
    "t": "X29E7",
    "http": 200,
-   "nombre": "X29E7",
+   "nombre": "LECER $ 0% vto.",
    "tipo": "CER",
    "n_flujos": 1
   }
