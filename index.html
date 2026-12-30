@@ -984,6 +984,10 @@ function editRatio(sym){
   if(!v.trim()){delete S.ratioOv[sym]}else{const p=parseRatio(v);if(!p){alert('Formato inválido. Usá por ejemplo 20:1');return}S.ratioOv[sym]=p.str}
   store('ratios',S.ratioOv);buildCed();renderCed();
 }
+/* Especie en dólares (D) de cada CEDEAR: en BYMA el ticker tiene hasta 5 letras, así que los códigos de 5 letras
+   no pueden agregar la D al final y usan otro nombre (GOOGL → GOGLD); los de una letra llevan punto (B.D, C.D). */
+const D_CODE={GOOGL:'GOGLD',B:'B.D',C:'C.D'};   // B (Barrick) y C (Citigroup): de una letra, BYMA les pone punto
+const dOf=(cm,sym)=>cm[D_CODE[sym]]||cm[sym+'D'];
 function buildCed(){
   const ced=S.data.cedears,us=S.data.us;if(!ced||!us){S.data.ced=null;return}
   const cm={};ced.forEach(c=>{if(c&&c.symbol)cm[c.symbol]=c});
@@ -993,7 +997,7 @@ function buildCed(){
     const cands=USMAP[sym]||[sym];let u=null,usym=null;for(const k of cands){if(us[k]&&ok(us[k].c)){u=us[k];usym=k;break}}if(!u)return;
     const rs=S.ratioOv[sym]||RATIOS[sym];const r=parseRatio(rs);if(!r)return;
     const sh=r.b/r.a; /* acciones por CEDEAR */
-    const d=cm[sym+'D'];
+    const d=dOf(cm,sym);
     out.push({sym,usym,ratio:rs,edited:!!S.ratioOv[sym],c:c.c,chg:c.pct_change,uc:u.c,uchg:u.pct_change,
       impl:c.c/(u.c*sh), implAsk:ok(c.px_ask)?c.px_ask/(u.c*sh):null,
       cD:(d&&ok(d.c))?d.c:null, volD:(d&&ok(d.v))?d.v*d.c:0,
@@ -1022,7 +1026,7 @@ function cedCalc(r,ccl,mep){
 const desvPill=(d,bad,raw)=>bad?`<span class="pill warn" title="Desvío ${pct(raw)}">revisar ratio</span>`:(d==null?'—':`<span class="pill ${Math.abs(d)<=0.01?'':d<0?'up':'down'}">${pct(d)} ${d<-0.01?'barato':(d>0.01?'caro':'en precio')}</span>`);
 function cedBoxExtra(code,ratio,usPx){
   const cm={};(S.data.cedears||[]).forEach(c=>{if(c&&c.symbol)cm[c.symbol]=c});
-  const c=cm[code],d=cm[code+'D'],pr=parseRatio(ratio),ccl=S.cedRef||(S.ref.ccl&&S.ref.ccl.v),mep=S.ref.mep&&S.ref.mep.v;
+  const c=cm[code],d=dOf(cm,code),pr=parseRatio(ratio),ccl=S.cedRef||(S.ref.ccl&&S.ref.ccl.v),mep=S.ref.mep&&S.ref.mep.v;
   if(!(c&&ok(c.c)&&pr&&ccl&&usPx))return '';
   const o=cedCalc({c:c.c,cD:d&&ok(d.c)?d.c:null,volD:d&&ok(d.v)?d.v*d.c:0,uc:usPx,sh:pr.b/pr.a,tc:d&&ok(d.c)?c.c/d.c:null},ccl,mep);
   let h=`<br>En pesos: <b>$ ${fmt(c.c)}</b> · justo $ ${fmt(o.justo)} · ${desvPill(o.desv,o.badA,o.rawDesv)}`;
