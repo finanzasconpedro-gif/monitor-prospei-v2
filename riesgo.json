@@ -1,20 +1,20 @@
 {
  "valor": 801.0,
- "fecha": "2026-12-31",
+ "fecha": "2027-01-01",
  "fuente": "Ámbito",
- "hora": "31-12-2026",
- "actualizado": "2027-01-01T01:51Z",
+ "hora": "01-01-2027",
+ "actualizado": "2027-01-01T20:46Z",
  "fuentes": [
   {
    "valor": 801.0,
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "fuente": "ArgentinaDatos"
   },
   {
    "valor": 801.0,
-   "fecha": "2026-12-31",
+   "fecha": "2027-01-01",
    "fuente": "Ámbito",
-   "hora": "31-12-2026"
+   "hora": "01-01-2027"
   }
  ],
  "hist": [
@@ -228,6 +228,10 @@
   },
   {
    "fecha": "2026-12-31",
+   "valor": 801.0
+  },
+  {
+   "fecha": "2027-01-01",
    "valor": 801.0
   }
  ]
